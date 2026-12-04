@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Haroutine US Weekly Report - New Format (Draft)</title>
+<style>:root{--color-fg:#1f2328;--color-fg-muted:#5d646e;--color-bg:#fff;--color-panel:#f7f6f3;--color-border-line:#dcd9d0;--color-ok:#12736c;--color-warn:#a85500;--color-bad:#b3261e;--font-anthropic-sans:system-ui,-apple-system,'Segoe UI',Roboto,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;--font-anthropic-serif:Georgia,'Times New Roman','Apple SD Gothic Neo','Malgun Gothic',serif;--cds-font-size-caption:12px;--cds-font-size-body:14px;--cds-font-size-heading:16px;--cds-font-size-title:26px;--cds-font-weight-medium:600;--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:16px;--cds-gap-xl:24px;--cds-pad-xs:4px;--cds-pad-sm:8px;--cds-pad-md:12px;--cds-pad-lg:16px;--cds-radius:8px;--cds-chart-muted:#b9b6ad;--cds-chart-grid:#e6e3da;--cds-chart-axis:#bbb;--cds-text-secondary:#5d646e;--cds-surface-popover:#fff;--cds-border:#ccc;--cds-shadow-popover:0 2px 8px rgba(0,0,0,.15)}*{box-sizing:border-box}html,body{margin:0;background:#fff}body{padding:16px 24px 0;font-family:var(--font-anthropic-sans)}</style>
+</head>
+<body>
+<div id="dash-root"><style>
+.wr-wrap{display:flex;flex-direction:column;gap:var(--cds-gap-lg);font-family:var(--font-anthropic-sans);color:var(--color-fg);--wr-ai:#6166d6}
+.wr-wrap [data-l="ko"]{display:none!important}
+.wr-wrap.is-ko [data-l="ko"]{display:revert!important}
+.wr-wrap.is-ko [data-l="en"]{display:none!important}
+.wr-head{display:flex;flex-direction:column;gap:var(--cds-gap-sm)}
+.wr-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:var(--cds-gap-md)}
+.wr-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.wr-lang{display:inline-flex;border:1px solid var(--color-border-line);border-radius:999px;overflow:hidden;background:var(--color-panel);flex:none}
+.wr-lang button{font:inherit;font-size:var(--cds-font-size-caption);padding:var(--cds-pad-xs) var(--cds-pad-md);border:0;background:transparent;color:var(--color-fg-muted);cursor:pointer}
+.wr-lang button[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg);font-weight:var(--cds-font-weight-medium)}
+.wr-lede{margin:0;font-size:var(--cds-font-size-body)}
+.wr-note{margin:0;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.wr-draft{border:1px solid var(--color-fg);border-radius:var(--cds-radius);padding:var(--cds-pad-md) var(--cds-pad-lg);background:var(--color-panel);font-size:var(--cds-font-size-body);line-height:1.5}
+.wr-draft b{display:block}
+.wr-legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm) var(--cds-gap-lg);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);align-items:center}
+.wr-tag{display:inline-block;align-self:flex-start;font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);padding:1px 9px;border-radius:999px;white-space:nowrap;color:var(--color-bg);line-height:1.5}
+.wr-tag.auto{background:var(--color-ok)}.wr-tag.own{background:var(--color-warn)}.wr-tag.ai{background:var(--wr-ai);color:#fff}.wr-tag.man{background:var(--color-fg-muted)}
+.wr-zone{border:1px solid;border-left-width:4px;border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-lg);min-width:0}
+.wr-zone.auto{border-color:var(--color-ok);background:color-mix(in srgb,var(--color-ok) 6%,transparent)}
+.wr-zone.ai{border-color:var(--wr-ai);background:color-mix(in srgb,var(--wr-ai) 7%,transparent)}
+.wr-zone.own{border-color:var(--color-warn);border-style:dashed;border-left-style:solid;background:color-mix(in srgb,var(--color-warn) 7%,transparent)}
+.wr-tabs{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);border-bottom:2px solid var(--color-fg);padding-bottom:var(--cds-pad-sm)}
+.wr-tab{font:inherit;font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);color:var(--color-fg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-sm) var(--cds-pad-lg);cursor:pointer}
+.wr-tab:hover{border-color:var(--color-fg)}
+.wr-tab.is-on{color:var(--color-bg);background:var(--color-fg);border-color:var(--color-fg)}
+.wr-page{display:flex;flex-direction:column;gap:var(--cds-gap-lg)}
+.wr-page[hidden]{display:none}
+.wr-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:var(--cds-gap-md)}
+.wr-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-xs);min-width:0}
+.wr-label{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.wr-num{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;min-height:1.2em}
+.wr-sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.wr-sub b,.wr-list b,.wr-p b{font-weight:var(--cds-font-weight-medium)}
+.wr-sec{display:flex;flex-direction:column;gap:var(--cds-gap-sm);min-width:0}
+.wr-h{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0}
+.wr-p{margin:0;font-size:var(--cds-font-size-body);line-height:1.55;font-variant-numeric:tabular-nums}
+.wr-list{margin:0;padding-left:1.4em;display:flex;flex-direction:column;gap:var(--cds-gap-xs);font-size:var(--cds-font-size-body);line-height:1.5;font-variant-numeric:tabular-nums}
+.wr-box{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-sm);min-width:0}
+.wr-box-h{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0;font-weight:var(--cds-font-weight-medium)}
+.wr-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--cds-gap-md)}
+.wr-keys{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.wr-key{display:inline-flex;align-items:center;gap:var(--cds-gap-xs)}
+.wr-sw{display:inline-block;width:10px;height:10px;border-radius:2px}
+.wr-sw-muted{background:var(--cds-chart-muted)}
+.wr-chart{position:relative;min-height:260px}
+.wr-chart svg{display:block;width:100%;overflow:visible}
+.wr-chart .wr-tick{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption);font-family:var(--font-anthropic-sans)}
+.wr-chart .wr-val{fill:var(--color-fg);font-size:var(--cds-font-size-caption);font-family:var(--font-anthropic-sans);font-variant-numeric:tabular-nums}
+.wr-chart .wr-grid{stroke:var(--cds-chart-grid);stroke-width:1}
+.wr-chart .wr-axis{stroke:var(--cds-chart-axis);stroke-width:1}
+.wr-chart .wr-hit{fill:transparent}
+.wr-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:var(--cds-pad-sm);font-size:var(--cds-font-size-caption);white-space:nowrap;z-index:2}
+.wr-tip-h{font-weight:var(--cds-font-weight-medium);color:var(--color-fg)}
+.wr-tip-r{color:var(--cds-text-secondary);font-variant-numeric:tabular-nums}
+.wr-msg{margin:0;padding:var(--cds-pad-lg) 0;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.wr-tablewrap{overflow-x:auto;background:var(--color-panel);border-radius:var(--cds-radius)}
+.wr-table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-body);font-variant-numeric:tabular-nums}
+.wr-table th{text-align:center;font-weight:var(--cds-font-weight-medium);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);padding:var(--cds-pad-sm);border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.wr-table th.th-own{box-shadow:inset 0 3px 0 var(--color-warn)}
+.wr-table th.th-auto{box-shadow:inset 0 3px 0 var(--color-ok)}
+.wr-table td{padding:var(--cds-pad-sm);border-bottom:1px solid var(--color-border-line);text-align:right;white-space:nowrap;vertical-align:top}
+.wr-table td.wr-left{text-align:left}
+.wr-table td.wr-cellwrap{white-space:normal;min-width:180px}
+.wr-table td.wr-empty{color:var(--color-fg-muted);font-style:italic;text-align:center}
+.wr-table tr.wr-total td{font-weight:var(--cds-font-weight-medium)}
+.wr-details{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.wr-details summary{cursor:pointer}
+.wr-details ol{margin:var(--cds-gap-sm) 0 0;padding-left:1.4em;display:flex;flex-direction:column;gap:var(--cds-gap-xs)}
+.wr-wrap{gap:var(--cds-gap-md)}
+.wr-wrap [hidden]{display:none!important}
+.wr-draft{padding:var(--cds-pad-sm) var(--cds-pad-md);font-size:var(--cds-font-size-caption);line-height:1.45}
+.wr-draft b{display:inline;margin-right:.4em}
+.wr-nav{margin-left:auto;display:inline-flex;gap:var(--cds-gap-xs)}
+.wr-arrow{font:inherit;font-size:var(--cds-font-size-heading);line-height:1;color:var(--color-fg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-sm) var(--cds-pad-md);cursor:pointer}
+.wr-arrow:hover,.wr-more:hover{border-color:var(--color-fg)}
+.wr-more{font:inherit;font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);color:var(--color-fg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-xs) var(--cds-pad-md);cursor:pointer;justify-self:start;align-self:flex-start}
+.wr-page{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--cds-gap-md);align-items:start}
+.wr-page>*{grid-column:1/-1}
+.wr-zone{padding:var(--cds-pad-md);gap:var(--cds-gap-md)}
+.wr-zone>.wr-tag{justify-self:start}
+.wr-card{padding:var(--cds-pad-md)}
+.wr-chart{min-height:var(--wr-chart-h,190px)}
+.wr-head,.wr-top{display:contents}
+.wr-title{white-space:nowrap;display:flex;align-items:center;gap:var(--cds-gap-sm)}
+.wr-badge{font-family:var(--font-anthropic-sans)}
+.wr-tabs{border-bottom:0;padding-bottom:0;align-items:center}
+.wr-tab{padding:var(--cds-pad-sm) var(--cds-pad-md)}
+.wr-wrap.is-sub #takeaway,.wr-wrap.is-sub #draft-note,.wr-wrap.is-sub #legend,.wr-wrap.is-sub #about{display:none}
+@media (min-width:900px){
+.wr-wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:start;column-gap:var(--cds-gap-lg)}
+.wr-wrap>*,.wr-head>*{grid-column:1/-1}
+.wr-top>.wr-title{grid-area:1/1;align-self:center}
+.wr-wrap>.wr-tabs{grid-area:1/2;align-self:center}
+.wr-top>.wr-lang{grid-area:1/3;align-self:center}
+}
+@media (min-width:900px){
+#summary-analysis,#sales-analysis,#ops-analysis{grid-column:span 5}
+#summary-decisions,#sales-notes,#ops-notes{grid-column:span 7}
+#marketing-analysis{grid-column:span 4}
+#marketing-notes{grid-column:span 8}
+#sales-numbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+#sales-numbers>*{grid-column:1/-1}
+#sales-numbers>#sales-weekly,#sales-numbers>#sales-roas,#sales-numbers>#sales-subs{grid-column:span 1}
+#sales-numbers>.wr-more{order:5}
+#sales-numbers>#sales-table-sec{order:6}
+#ops-numbers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#ops-numbers>*{grid-column:1/-1}
+#ops-numbers>#ops-units,#ops-numbers>#ops-sku{grid-column:span 1}
+#marketing-numbers{display:grid;grid-template-columns:240px minmax(0,1fr)}
+#marketing-kpis{grid-template-columns:minmax(0,1fr);grid-auto-rows:1fr;height:100%}
+#marketing-numbers>.wr-tag{grid-column:1/-1}
+}
+@media print{.wr-tip,.wr-tabs,.wr-lang,.wr-more{display:none}.wr-page{break-before:page;zoom:1!important}.wr-page:first-of-type{break-before:auto}}
+</style>
+<div class="wr-wrap">
+  <header class="wr-head">
+    <div class="wr-top">
+      <h1 class="wr-title" id="title"><span data-l="en">Haroutine US Weekly Report</span><span data-l="ko" lang="ko">하루틴 US 주간보고</span> <span class="wr-tag man wr-badge"><span data-l="en">Draft</span><span data-l="ko" lang="ko">초안</span></span></h1>
+      <div class="wr-lang" id="lang" role="group" aria-label="Language"><button type="button" data-set-lang="en" aria-pressed="true">English</button><button type="button" data-set-lang="ko" aria-pressed="false" lang="ko">한국어</button></div>
+    </div>
+    <p class="wr-lede" id="takeaway"><span data-l="en">Week of <b data-draw="s_week" data-source="latest" data-field="week" data-row="0">—</b>: total sales were <b data-draw="s_total" data-source="latest" data-field="total" data-row="0">—</b>, and month-to-date sales are at <b data-draw="s_mtd_pct" data-source="sales_table" data-field="mtd_pct" data-where="channel=Total">—</b> of the monthly plan.</span><span data-l="ko" lang="ko"><b data-draw="s_week" data-source="latest" data-field="week" data-row="0">—</b> 주차: 총매출은 <b data-draw="s_total" data-source="latest" data-field="total" data-row="0">—</b>이고, 월 누계 매출은 월 계획의 <b data-draw="s_mtd_pct" data-source="sales_table" data-field="mtd_pct" data-where="channel=Total">—</b>입니다.</span></p>
+    <div class="wr-draft" id="draft-note"><b><span data-l="en">This is a first draft, and it is my own proposal.</span><span data-l="ko" lang="ko">이 자료는 첫 초안이며 제 개인 의견입니다.</span></b><span data-l="en">It has gaps. Please tell me what is wrong or missing, and let's discuss and improve it together. For this draft the numbers were typed in from the Haroutine WOW Report 2026 slides. The goal is for the page to read them directly from data the team already keeps.</span><span data-l="ko" lang="ko">부족한 부분이 있습니다. 틀리거나 빠진 부분을 알려 주시면 같이 토론해서 개선하겠습니다. 이 초안의 숫자는 Haroutine WOW Report 2026 슬라이드에서 옮겨 적었습니다. 목표는 팀이 이미 관리하는 데이터를 화면이 직접 읽는 것입니다.</span></div>
+    <div class="wr-legend" id="legend">
+      <span><span class="wr-tag auto"><span data-l="en">Automatic</span><span data-l="ko" lang="ko">자동</span></span> <span data-l="en">numbers fill themselves in</span><span data-l="ko" lang="ko">숫자는 자동으로 채워집니다</span></span>
+      <span><span class="wr-tag ai"><span data-l="en">Drafted</span><span data-l="ko" lang="ko">초안 제공</span></span> <span data-l="en">analysis is written for you to check</span><span data-l="ko" lang="ko">분석은 초안이 제공되고 담당자가 확인합니다</span></span>
+      <span><span class="wr-tag own"><span data-l="en">You write</span><span data-l="ko" lang="ko">직접 작성</span></span> <span data-l="en">only what needs words</span><span data-l="ko" lang="ko">글로 표현할 것만 씁니다</span></span>
+      <span><span class="wr-tag man"><span data-l="en">By hand for now</span><span data-l="ko" lang="ko">아직 수동</span></span> <span data-l="en">not connected to a data source yet</span><span data-l="ko" lang="ko">아직 데이터에 연결되지 않음</span></span>
+    </div>
+  </header>
+
+  <nav class="wr-tabs" id="tabs" role="tablist" aria-label="Report pages">
+    <button type="button" class="wr-tab is-on" role="tab" id="tab-summary" data-tab="summary" aria-selected="true"><span data-l="en">Summary</span><span data-l="ko" lang="ko">요약</span></button>    <button type="button" class="wr-tab" role="tab" id="tab-sales" data-tab="sales" aria-selected="false"><span data-l="en">Sales</span><span data-l="ko" lang="ko">영업</span></button>
+
+    <button type="button" class="wr-tab" role="tab" id="tab-retail" data-tab="retail" aria-selected="false"><span data-l="en">Retail Partners</span><span data-l="ko" lang="ko">납품처</span></button>
+    <button type="button" class="wr-tab" role="tab" id="tab-marketing" data-tab="marketing" aria-selected="false"><span data-l="en">Marketing</span><span data-l="ko" lang="ko">마케팅</span></button>
+    <button type="button" class="wr-tab" role="tab" id="tab-ops" data-tab="ops" aria-selected="false">Product &amp; Ops</button>
+    <button type="button" class="wr-tab" role="tab" id="tab-decisions" data-tab="decisions" aria-selected="false"><span data-l="en">Decisions</span><span data-l="ko" lang="ko">결정사항</span></button>
+<span class="wr-nav"><button type="button" class="wr-arrow" data-step="-1" aria-label="Previous page">&#8249;</button><button type="button" class="wr-arrow" data-step="1" aria-label="Next page">&#8250;</button></span>
+</nav>
+
+  <section class="wr-page" id="summary">
+    <div class="wr-zone auto" id="summary-numbers"><span class="wr-tag auto"><span data-l="en">Automatic</span><span data-l="ko" lang="ko">자동</span></span>
+      <div class="wr-cards" id="summary-kpis">
+        <div class="wr-card" id="card-total">
+          <span class="wr-label"><span data-l="en">Total sales, latest week</span><span data-l="ko" lang="ko">총매출, 최근 주</span></span>
+          <span class="wr-num dash-skeleton" data-draw="k_total" data-source="latest" data-field="total" data-row="0">—</span>
+          <span class="wr-sub">Amazon <span data-draw="k_amz" data-source="latest" data-field="amazon" data-row="0">—</span> + Shopify <span data-draw="k_shop" data-source="latest" data-field="shopify" data-row="0">—</span></span>
+        </div>
+        <div class="wr-card" id="card-mtd">
+          <span class="wr-label"><span data-l="en">Month-to-date vs monthly plan</span><span data-l="ko" lang="ko">월 누계 / 월 계획</span></span>
+          <span class="wr-num dash-skeleton" data-draw="k_mtd_pct" data-source="sales_table" data-field="mtd_pct" data-where="channel=Total">—</span>
+          <span class="wr-sub"><span data-l="en"><b data-draw="k_mtd" data-source="sales_table" data-field="mtd" data-where="channel=Total">—</b> of <b data-draw="k_plan" data-source="sales_table" data-field="monthly_plan" data-where="channel=Total">—</b> plan</span><span data-l="ko" lang="ko">계획 <b data-draw="k_plan" data-source="sales_table" data-field="monthly_plan" data-where="channel=Total">—</b> 중 <b data-draw="k_mtd" data-source="sales_table" data-field="mtd" data-where="channel=Total">—</b></span></span>
+        </div>
+        <div class="wr-card" id="card-pace">
+          <span class="wr-label"><span data-l="en">Month-end pace vs plan</span><span data-l="ko" lang="ko">월말 예상 / 계획</span></span>
+          <span class="wr-num dash-skeleton" data-draw="k_proj_pct" data-source="projection" data-field="projected_pct" data-where="channel=Total">—</span>
+          <span class="wr-sub"><span data-l="en">about <b data-draw="k_proj" data-source="projection" data-field="projected" data-where="channel=Total">—</b> if the month continues at the same daily pace</span><span data-l="ko" lang="ko">같은 일평균 속도가 이어지면 약 <b data-draw="k_proj" data-source="projection" data-field="projected" data-where="channel=Total">—</b></span></span>
+        </div>
+        <div class="wr-card" id="card-roas">
+          <span class="wr-label"><span data-l="en">Amazon PPC ROAS, latest week</span><span data-l="ko" lang="ko">Amazon PPC ROAS, 최근 주</span> <span class="wr-tag man"><span data-l="en">By hand for now</span><span data-l="ko" lang="ko">아직 수동</span></span></span>
+          <span class="wr-num dash-skeleton" data-draw="k_roas" data-source="latest" data-field="roas" data-row="0">—</span>
+          <span class="wr-sub"><span data-l="en"><b data-draw="k_prev_roas" data-source="latest" data-field="prev_roas" data-row="0">—</b> in the previous report. ROAS is ad revenue divided by ad spend.</span><span data-l="ko" lang="ko">직전 보고 <b data-draw="k_prev_roas" data-source="latest" data-field="prev_roas" data-row="0">—</b>. ROAS는 광고 매출을 광고비로 나눈 값입니다.</span></span>
+        </div>
+        <div class="wr-card" id="card-units">
+          <span class="wr-label"><span data-l="en">Units sold, latest week</span><span data-l="ko" lang="ko">판매 수량, 최근 주</span></span>
+          <span class="wr-num dash-skeleton" data-draw="k_units" data-source="ops_latest" data-field="units" data-row="0">—</span>
+          <span class="wr-sub"><span data-l="en"><b data-draw="k_units_wow" data-source="ops_latest" data-field="wow_pct" data-row="0">—</b> week over week</span><span data-l="ko" lang="ko">전주 대비 <b data-draw="k_units_wow" data-source="ops_latest" data-field="wow_pct" data-row="0">—</b></span></span>
+        </div>
+        <div class="wr-card" id="card-subs">
+          <span class="wr-label"><span data-l="en">Active Shopify subscribers</span><span data-l="ko" lang="ko">Shopify 활성 구독자</span></span>
+          <span class="wr-num dash-skeleton" data-draw="k_active" data-source="latest" data-field="active_subs" data-row="0">—</span>
+          <span class="wr-sub"><span data-l="en"><b data-draw="k_new" data-source="latest" data-field="new_subs" data-row="0">—</b> new and <b data-draw="k_unsubs" data-source="latest" data-field="unsubs" data-row="0">—</b> unsubscribed in the latest week</span><span data-l="ko" lang="ko">최근 주 신규 <b data-draw="k_new" data-source="latest" data-field="new_subs" data-row="0">—</b>, 해지 <b data-draw="k_unsubs" data-source="latest" data-field="unsubs" data-row="0">—</b></span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="wr-zone ai" id="summary-analysis"><span class="wr-tag ai"><span data-l="en">Drafted</span><span data-l="ko" lang="ko">초안 제공</span></span>
+      <h2 class="wr-h"><span data-l="en">What the numbers say</span><span data-l="ko" lang="ko">숫자가 말하는 것</span></h2>
+      <ol class="wr-list">
+        <li><span data-l="en">At the current daily pace the month ends near <b data-draw="a_proj" data-source="projection" data-field="projected" data-where="channel=Total">—</b>, about <b data-draw="a_proj_pct" data-source="projection" data-field="projected_pct" data-where="channel=Total">—</b> of the <b data-draw="a_plan" data-source="sales_table" data-field="monthly_plan" data-where="channel=Total">—</b> plan (<b data-draw="a_day" data-source="projection" data-field="day" data-where="channel=Total">—</b> of <b data-draw="a_days" data-source="projection" data-field="days_in_month" data-where="channel=Total">—</b> days elapsed).</span><span data-l="ko" lang="ko">현재 일평균 속도면 월말 약 <b data-draw="a_proj" data-source="projection" data-field="projected" data-where="channel=Total">—</b>로, 계획 <b data-draw="a_plan" data-source="sales_table" data-field="monthly_plan" data-where="channel=Total">—</b>의 약 <b data-draw="a_proj_pct" data-source="projection" data-field="projected_pct" data-where="channel=Total">—</b>입니다 (<b data-draw="a_days" data-source="projection" data-field="days_in_month" data-where="channel=Total">—</b>일 중 <b data-draw="a_day" data-source="projection" data-field="day" data-where="channel=Total">—</b>일 경과).</span></li>
+        <li><span data-l="en">Shopify sales moved <b data-draw="a_shop_wow" data-source="channel_latest" data-field="shopify_wow_pct" data-row="0">—</b> week over week. Storefront sessions were <b data-draw="a_sessions" data-source="channel_latest" data-field="sessions" data-row="0">—</b> and conversion went from <b data-draw="a_conv_prev" data-source="channel_latest" data-field="prev_conversion_pct" data-row="0">—</b> to <b data-draw="a_conv" data-source="channel_latest" data-field="conversion_pct" data-row="0">—</b>.</span><span data-l="ko" lang="ko">Shopify 매출은 전주 대비 <b data-draw="a_shop_wow" data-source="channel_latest" data-field="shopify_wow_pct" data-row="0">—</b>입니다. 스토어 세션은 <b data-draw="a_sessions" data-source="channel_latest" data-field="sessions" data-row="0">—</b>이고 전환율은 <b data-draw="a_conv_prev" data-source="channel_latest" data-field="prev_conversion_pct" data-row="0">—</b>에서 <b data-draw="a_conv" data-source="channel_latest" data-field="conversion_pct" data-row="0">—</b>로 바뀌었습니다.</span></li>
+        <li><span data-l="en">Amazon sales moved <b data-draw="a_amz_wow" data-source="channel_latest" data-field="amazon_wow_pct" data-row="0">—</b> week over week. PPC ROAS was <b data-draw="a_roas" data-source="latest" data-field="roas" data-row="0">—</b>, and <b data-draw="a_roas_prev" data-source="latest" data-field="prev_roas" data-row="0">—</b> in the previous report.</span><span data-l="ko" lang="ko">Amazon 매출은 전주 대비 <b data-draw="a_amz_wow" data-source="channel_latest" data-field="amazon_wow_pct" data-row="0">—</b>입니다. PPC ROAS는 <b data-draw="a_roas" data-source="latest" data-field="roas" data-row="0">—</b>이고 직전 보고는 <b data-draw="a_roas_prev" data-source="latest" data-field="prev_roas" data-row="0">—</b>입니다.</span></li>
+        <li><span data-l="en">Month to date, units are at <b data-draw="a_units_pct" data-source="unit_pace" data-field="units_plan_pct" data-row="0">—</b> of the unit plan and sales are at <b data-draw="a_sales_plan" data-source="sales_table" data-field="mtd_pct" data-where="channel=Total">—</b> of the sales plan.</span><span data-l="ko" lang="ko">월 누계 기준 수량은 수량 계획의 <b data-draw="a_units_pct" data-source="unit_pace" data-field="units_plan_pct" data-row="0">—</b>, 매출은 매출 계획의 <b data-draw="a_sales_plan" data-source="sales_table" data-field="mtd_pct" data-where="channel=Total">—</b>입니다.</span></li>
+      </ol>
+      <p class="wr-note"><span data-l="en">These lines are worked out from the numbers. The reasons behind them are for each owner to add.</span><span data-l="ko" lang="ko">이 문장들은 숫자에서 계산한 것입니다. 이유는 각 담당자가 추가합니다.</span></p>
+    </div>
+
+    <div class="wr-zone own" id="summary-decisions"><span class="wr-tag own"><span data-l="en">You write</span><span data-l="ko" lang="ko">직접 작성</span></span>
+      <h2 class="wr-h"><span data-l="en">Decisions needed this week:</span><span data-l="ko" lang="ko">이번 주 필요한 결정:</span> <span data-draw="c_decisions" data-source="counts" data-field="decisions" data-row="0">—</span></h2>
+      <ol class="wr-list" data-draw="l_decisions" data-source="decisions"></ol>
+    </div>
+    <div class="wr-box" id="summary-retail">
+      <p class="wr-box-h"><span data-l="en">Retail partners</span><span data-l="ko" lang="ko">납품처</span></p>
+      <p class="wr-p"><span data-l="en"><b data-draw="c_partners" data-source="counts" data-field="partners" data-row="0">—</b> partners are listed. <b data-draw="c_partners_data" data-source="counts" data-field="partners_with_data" data-row="0">—</b> of them have delivery and payment figures so far. See the Retail Partners page for what is needed.</span><span data-l="ko" lang="ko">납품처 <b data-draw="c_partners" data-source="counts" data-field="partners" data-row="0">—</b>곳이 등록되어 있습니다. 그중 납품과 대금 숫자가 있는 곳은 <b data-draw="c_partners_data" data-source="counts" data-field="partners_with_data" data-row="0">—</b>곳입니다. 필요한 것은 납품처 화면에 있습니다.</span></p>
+    </div>
+  </section>
+
+  <section class="wr-page" id="retail" hidden>
+    <div class="wr-sec">
+      <h2 class="wr-h"><span data-l="en">Retail partners: delivery, payment and sell-through</span><span data-l="ko" lang="ko">납품처: 납품, 대금, 매장 판매</span></h2>
+      <p class="wr-p"><span data-l="en">This page answers three questions for each partner: how many units were delivered, when payment is due and received, and how many units sold in store. <b data-draw="rp_partners" data-source="counts" data-field="partners" data-row="0">—</b> partners are listed and <b data-draw="rp_partners_data" data-source="counts" data-field="partners_with_data" data-row="0">—</b> have figures so far.</span><span data-l="ko" lang="ko">이 화면은 납품처별로 세 가지를 보여줍니다: 몇 개를 납품했는지, 대금 예정일과 입금일이 언제인지, 매장에서 몇 개가 팔렸는지. 납품처 <b data-draw="rp_partners" data-source="counts" data-field="partners" data-row="0">—</b>곳이 등록되어 있고 숫자가 있는 곳은 <b data-draw="rp_partners_data" data-source="counts" data-field="partners_with_data" data-row="0">—</b>곳입니다.</span></p>
+      <p class="wr-note"><span class="wr-tag own"><span data-l="en">You write</span><span data-l="ko" lang="ko">직접 작성</span></span> <span data-l="en">columns with an orange line: status, next step, and units sold when a partner reports them.</span><span data-l="ko" lang="ko">주황색 선이 있는 열: 상태, 다음 단계, 납품처가 알려주는 매장 판매 수량.</span> <span class="wr-tag auto"><span data-l="en">Automatic</span><span data-l="ko" lang="ko">자동</span></span> <span data-l="en">columns with a green line come from shipment records and accounting once they are connected.</span><span data-l="ko" lang="ko">초록색 선이 있는 열은 출고 기록과 회계 자료가 연결되면 들어옵니다.</span></p>
+      <div class="wr-tablewrap">
+        <table class="wr-table" id="partners-table" data-source="partners" data-row-key="partner">
+          <thead><tr><th data-field="partner" class="th-own"><span data-l="en">Partner</span><span data-l="ko" lang="ko">납품처</span></th><th data-field="status" class="th-own"><span data-l="en">Status</span><span data-l="ko" lang="ko">상태</span></th><th data-field="next_step" class="th-own"><span data-l="en">Next step</span><span data-l="ko" lang="ko">다음 단계</span></th><th data-field="units_delivered" class="th-auto"><span data-l="en">Units delivered</span><span data-l="ko" lang="ko">납품 수량</span></th><th data-field="invoice_amount" class="th-auto"><span data-l="en">Invoice amount</span><span data-l="ko" lang="ko">청구 금액</span></th><th data-field="payment_due" class="th-auto"><span data-l="en">Payment due</span><span data-l="ko" lang="ko">대금 예정일</span></th><th data-field="paid_on" class="th-auto"><span data-l="en">Paid on</span><span data-l="ko" lang="ko">입금일</span></th><th data-field="units_sold" class="th-own"><span data-l="en">Units sold in store</span><span data-l="ko" lang="ko">매장 판매 수량</span></th></tr></thead>
+          <tbody data-draw="t_partners"></tbody>
+        </table>
+      </div>
+    </div>
+    
+  </section>
+
+  <section class="wr-page" id="sales" hidden>
+    <div class="wr-zone auto" id="sales-numbers"><span class="wr-tag auto"><span data-l="en">Automatic</span><span data-l="ko" lang="ko">자동</span></span>
+      <div class="wr-sec" id="sales-weekly">
+        <h2 class="wr-h"><span data-l="en">Weekly sales by channel</span><span data-l="ko" lang="ko">채널별 주간 매출</span></h2>
+        <div class="wr-keys"><span class="wr-key"><span class="wr-sw" data-swatch="0"></span>Amazon</span><span class="wr-key"><span class="wr-sw" data-swatch="1"></span>Shopify</span></div>
+        <div class="wr-chart dash-skeleton" id="chart-sales" data-draw="c_sales" data-source="weeks"></div>
+        <p class="wr-note"><span data-l="en">Weeks without a report are left blank.</span><span data-l="ko" lang="ko">보고가 없는 주는 비워 두었습니다.</span></p>
+      </div>
+      <button type="button" class="wr-more" data-more="sales-table-sec" aria-expanded="false"><span data-l="en">Show or hide the tables: sales against plan and month-end pace</span><span data-l="ko" lang="ko">표 보기/숨기기: 계획 대비 매출과 월말 예상</span></button>
+<div class="wr-sec" id="sales-table-sec" hidden>
+        <h2 class="wr-h"><span data-l="en">Sales against the monthly plan</span><span data-l="ko" lang="ko">월 계획 대비 매출</span></h2>
+        <div class="wr-tablewrap">
+          <table class="wr-table" id="sales-table" data-source="sales_table" data-row-key="channel">
+            <thead><tr><th data-field="channel"><span data-l="en">Channel</span><span data-l="ko" lang="ko">채널</span></th><th data-field="monthly_plan"><span data-l="en">Monthly plan</span><span data-l="ko" lang="ko">월 계획</span></th><th data-field="weekly_actual"><span data-l="en">Weekly actual</span><span data-l="ko" lang="ko">주간 실적</span></th><th data-field="mtd"><span data-l="en">MTD</span><span data-l="ko" lang="ko">월 누계</span></th><th data-field="mtd_pct"><span data-l="en">MTD % of plan</span><span data-l="ko" lang="ko">계획 대비 %</span></th><th data-field="ytd"><span data-l="en">YTD</span><span data-l="ko" lang="ko">연 누계</span></th></tr></thead>
+            <tbody data-draw="t_sales"></tbody>
+          </table>
+        </div>
+        <h2 class="wr-h"><span data-l="en">Where the month ends at the current pace</span><span data-l="ko" lang="ko">현재 속도일 때 월말 예상</span></h2>
+        <div class="wr-tablewrap">
+          <table class="wr-table" id="projection-table" data-source="projection" data-row-key="channel">
+            <thead><tr><th data-field="channel"><span data-l="en">Channel</span><span data-l="ko" lang="ko">채널</span></th><th data-field="projected"><span data-l="en">Projected month-end sales</span><span data-l="ko" lang="ko">월말 예상 매출</span></th><th data-field="projected_pct"><span data-l="en">Projected % of plan</span><span data-l="ko" lang="ko">계획 대비 예상 %</span></th></tr></thead>
+            <tbody data-draw="t_proj"></tbody>
+          </table>
+        </div>
+        <p class="wr-note"><span data-l="en">Projection is month-to-date sales divided by days elapsed, times days in the month.</span><span data-l="ko" lang="ko">예상치는 월 누계 매출을 경과 일수로 나눈 뒤 그 달의 일수를 곱한 값입니다.</span></p>
+      </div>
+      <div class="wr-sec" id="sales-roas">
+        <h2 class="wr-h"><span data-l="en">Amazon PPC ROAS by week</span><span data-l="ko" lang="ko">주차별 Amazon PPC ROAS</span> <span class="wr-tag man"><span data-l="en">By hand for now</span><span data-l="ko" lang="ko">아직 수동</span></span></h2>
+        <div class="wr-chart dash-skeleton" id="chart-roas" data-draw="c_roas" data-source="weeks"></div>
+      </div>
+      <div class="wr-sec" id="sales-subs">
+        <h2 class="wr-h"><span data-l="en">Shopify subscriptions: new vs unsubscribed by week</span><span data-l="ko" lang="ko">Shopify 구독: 주차별 신규와 해지</span></h2>
+        <div class="wr-keys"><span class="wr-key"><span class="wr-sw" data-swatch="0"></span><span data-l="en">New subscriptions</span><span data-l="ko" lang="ko">신규 구독</span></span><span class="wr-key"><span class="wr-sw wr-sw-muted"></span><span data-l="en">Unsubscribed</span><span data-l="ko" lang="ko">해지</span></span></div>
+        <div class="wr-chart dash-skeleton" id="chart-subs" data-draw="c_subs" data-source="weeks"></div>
+      </div>
+    </div>
+    <div class="wr-zone ai" id="sales-analysis"><span class="wr-tag ai"><span data-l="en">Drafted</span><span data-l="ko" lang="ko">초안 제공</span></span>
+      <h2 class="wr-h"><span data-l="en">What the numbers say</span><span data-l="ko" lang="ko">숫자가 말하는 것</span></h2>
+      <ol class="wr-list">
+        <li><span data-l="en">ROAS has moved between <b data-draw="d_roas_min" data-source="sales_ranges" data-field="roas_min" data-row="0">—</b> (<b data-draw="d_roas_min_week" data-source="sales_ranges" data-field="roas_min_week" data-row="0">—</b>) and <b data-draw="d_roas_max" data-source="sales_ranges" data-field="roas_max" data-row="0">—</b> (<b data-draw="d_roas_max_week" data-source="sales_ranges" data-field="roas_max_week" data-row="0">—</b>). The latest week is <b data-draw="d_roas_latest" data-source="sales_ranges" data-field="roas_latest" data-row="0">—</b>.</span><span data-l="ko" lang="ko">ROAS는 <b data-draw="d_roas_min" data-source="sales_ranges" data-field="roas_min" data-row="0">—</b> (<b data-draw="d_roas_min_week" data-source="sales_ranges" data-field="roas_min_week" data-row="0">—</b>)에서 <b data-draw="d_roas_max" data-source="sales_ranges" data-field="roas_max" data-row="0">—</b> (<b data-draw="d_roas_max_week" data-source="sales_ranges" data-field="roas_max_week" data-row="0">—</b>) 사이에서 움직였습니다. 최근 주는 <b data-draw="d_roas_latest" data-source="sales_ranges" data-field="roas_latest" data-row="0">—</b>입니다.</span></li>
+        <li><span data-l="en">Shopify storefront sessions were <b data-draw="a_sessions" data-source="channel_latest" data-field="sessions" data-row="0">—</b> and conversion went from <b data-draw="a_conv_prev" data-source="channel_latest" data-field="prev_conversion_pct" data-row="0">—</b> to <b data-draw="a_conv" data-source="channel_latest" data-field="conversion_pct" data-row="0">—</b>.</span><span data-l="ko" lang="ko">Shopify 스토어 세션은 <b data-draw="a_sessions" data-source="channel_latest" data-field="sessions" data-row="0">—</b>이고 전환율은 <b data-draw="a_conv_prev" data-source="channel_latest" data-field="prev_conversion_pct" data-row="0">—</b>에서 <b data-draw="a_conv" data-source="channel_latest" data-field="conversion_pct" data-row="0">—</b>로 바뀌었습니다.</span></li>
+        <li><span data-l="en">Active subscribers went from <b data-draw="d_subs_first" data-source="sales_ranges" data-field="subs_first" data-row="0">—</b> (<b data-draw="d_subs_first_week" data-source="sales_ranges" data-field="subs_first_week" data-row="0">—</b>) to <b data-draw="d_subs_latest" data-source="sales_ranges" data-field="subs_latest" data-row="0">—</b>.</span><span data-l="ko" lang="ko">활성 구독자는 <b data-draw="d_subs_first" data-source="sales_ranges" data-field="subs_first" data-row="0">—</b>명 (<b data-draw="d_subs_first_week" data-source="sales_ranges" data-field="subs_first_week" data-row="0">—</b>)에서 <b data-draw="d_subs_latest" data-source="sales_ranges" data-field="subs_latest" data-row="0">—</b>명이 되었습니다.</span></li>
+      </ol>
+    </div>
+    <div class="wr-zone own" id="sales-notes"><span class="wr-tag own"><span data-l="en">You write</span><span data-l="ko" lang="ko">직접 작성</span></span>
+      <div class="wr-two">
+        <div class="wr-box" id="notes-why">
+          <p class="wr-box-h"><span data-l="en">Why did it move? (from this week's slides)</span><span data-l="ko" lang="ko">왜 움직였나? (이번 주 슬라이드에서)</span></p>
+          <ul class="wr-list" data-draw="n_sales_why" data-source="notes"></ul>
+        </div>
+        <div class="wr-box" id="notes-plan">
+          <p class="wr-box-h"><span data-l="en">Action plan (from this week's slides)</span><span data-l="ko" lang="ko">Action plan (이번 주 슬라이드에서)</span></p>
+          <ul class="wr-list" data-draw="n_sales_plan" data-source="notes"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wr-page" id="ops" hidden>
+    <div class="wr-zone auto" id="ops-numbers"><span class="wr-tag auto"><span data-l="en">Automatic</span><span data-l="ko" lang="ko">자동</span></span>
+      <div class="wr-cards" id="ops-kpis">
+        <div class="wr-card" id="card-ops-units">
+          <span class="wr-label"><span data-l="en">Units sold, latest week</span><span data-l="ko" lang="ko">판매 수량, 최근 주</span></span>
+          <span class="wr-num dash-skeleton" data-draw="o_units" data-source="ops_latest" data-field="units" data-row="0">—</span>
+          <span class="wr-sub"><span data-l="en"><b data-draw="o_units_wow" data-source="ops_latest" data-field="wow_pct" data-row="0">—</b> vs <b data-draw="o_prev_units" data-source="ops_latest" data-field="prev_units" data-row="0">—</b> the week before</span><span data-l="ko" lang="ko">전주 <b data-draw="o_prev_units" data-source="ops_latest" data-field="prev_units" data-row="0">—</b> 대비 <b data-draw="o_units_wow" data-source="ops_latest" data-field="wow_pct" data-row="0">—</b></span></span>
+        </div>
+        <div class="wr-card" id="card-ops-plan">
+          <span class="wr-label"><span data-l="en">Units month to date vs unit plan</span><span data-l="ko" lang="ko">월 누계 수량 / 수량 계획</span></span>
+          <span class="wr-num dash-skeleton" data-draw="o_vs_plan" data-source="ops_latest" data-field="mtd_vs_plan_pct" data-row="0">—</span>
+          <span class="wr-sub"><span data-l="en"><b data-draw="o_vs_prior" data-source="ops_latest" data-field="mtd_vs_prior_month_pct" data-row="0">—</b> vs the prior month</span><span data-l="ko" lang="ko">전월 대비 <b data-draw="o_vs_prior" data-source="ops_latest" data-field="mtd_vs_prior_month_pct" data-row="0">—</b></span></span>
+        </div>
+        <div class="wr-card" id="card-ops-cover">
+          <span class="wr-label"><span data-l="en">AMC Jar stock cover</span><span data-l="ko" lang="ko">AMC Jar 재고 커버</span></span>
+          <span class="wr-num"><span class="dash-skeleton" data-draw="o_cover" data-source="ops_latest" data-field="amc_jar_cover_weeks" data-row="0">—</span> <span data-l="en">weeks</span><span data-l="ko" lang="ko">주</span></span>
+          <span class="wr-sub"><span data-l="en">Cover is stock on hand divided by weekly sales.</span><span data-l="ko" lang="ko">커버는 보유 재고를 주간 판매량으로 나눈 값입니다.</span></span>
+        </div>
+        <div class="wr-card" id="card-ops-expired">
+          <span class="wr-label"><span data-l="en">Expired units at the 3PL</span><span data-l="ko" lang="ko">3PL 만료 재고</span></span>
+          <span class="wr-num dash-skeleton" data-draw="o_expired" data-source="ops_latest" data-field="expired_units" data-row="0">—</span>
+          <span class="wr-sub"><span data-l="en">Disposal about <b data-draw="o_disposal" data-source="ops_latest" data-field="disposal_cost" data-row="0">—</b>; storage about <b data-draw="o_storage" data-source="ops_latest" data-field="storage_cost_month" data-row="0">—</b> a month</span><span data-l="ko" lang="ko">폐기 약 <b data-draw="o_disposal" data-source="ops_latest" data-field="disposal_cost" data-row="0">—</b>; 보관 월 약 <b data-draw="o_storage" data-source="ops_latest" data-field="storage_cost_month" data-row="0">—</b></span></span>
+        </div>
+        <div class="wr-card" id="card-ops-writeoff">
+          <span class="wr-label"><span data-l="en">Expired-product write-off, 2026</span><span data-l="ko" lang="ko">만료 제품 폐기 손실, 2026</span></span>
+          <span class="wr-num">$<span class="dash-skeleton" data-draw="o_writeoff" data-source="ops_latest" data-field="writeoff_2026_k" data-row="0">—</span>K</span>
+          <span class="wr-sub"><span data-l="en">Potential additional write-off in 2027: $<b data-draw="o_potential" data-source="ops_latest" data-field="potential_writeoff_2027_k" data-row="0">—</b>K</span><span data-l="ko" lang="ko">2027년 추가 가능 손실: $<b data-draw="o_potential" data-source="ops_latest" data-field="potential_writeoff_2027_k" data-row="0">—</b>K</span></span>
+        </div>
+      </div>
+      <div class="wr-sec" id="ops-units">
+        <h2 class="wr-h"><span data-l="en">Units sold by week</span><span data-l="ko" lang="ko">주차별 판매 수량</span></h2>
+        <div class="wr-chart dash-skeleton" id="chart-units" data-draw="c_units" data-source="units_weekly"></div>
+        <p class="wr-note"><span data-l="en">Weeks without a figure are left blank.</span><span data-l="ko" lang="ko">숫자가 없는 주는 비워 두었습니다.</span></p>
+      </div>
+      <div class="wr-sec" id="ops-sku">
+        <h2 class="wr-h"><span data-l="en">Week-over-week unit change by product, latest week</span><span data-l="ko" lang="ko">제품별 전주 대비 수량 증감, 최근 주</span></h2>
+        <div class="wr-chart dash-skeleton" id="chart-sku" data-draw="c_sku" data-source="sku_wow"></div>
+      </div>
+    </div>
+    <div class="wr-zone ai" id="ops-analysis"><span class="wr-tag ai"><span data-l="en">Drafted</span><span data-l="ko" lang="ko">초안 제공</span></span>
+      <h2 class="wr-h"><span data-l="en">What the numbers say</span><span data-l="ko" lang="ko">숫자가 말하는 것</span></h2>
+      <ol class="wr-list">
+        <li><span data-l="en">Weekly units ranged from <b data-draw="d_units_min" data-source="unit_ranges" data-field="units_min" data-row="0">—</b> (<b data-draw="d_units_min_week" data-source="unit_ranges" data-field="units_min_week" data-row="0">—</b>) to <b data-draw="d_units_max" data-source="unit_ranges" data-field="units_max" data-row="0">—</b> (<b data-draw="d_units_max_week" data-source="unit_ranges" data-field="units_max_week" data-row="0">—</b>). The latest week is <b data-draw="d_units_latest" data-source="unit_ranges" data-field="units_latest" data-row="0">—</b>.</span><span data-l="ko" lang="ko">주간 수량은 <b data-draw="d_units_min" data-source="unit_ranges" data-field="units_min" data-row="0">—</b>개 (<b data-draw="d_units_min_week" data-source="unit_ranges" data-field="units_min_week" data-row="0">—</b>)에서 <b data-draw="d_units_max" data-source="unit_ranges" data-field="units_max" data-row="0">—</b>개 (<b data-draw="d_units_max_week" data-source="unit_ranges" data-field="units_max_week" data-row="0">—</b>) 사이였습니다. 최근 주는 <b data-draw="d_units_latest" data-source="unit_ranges" data-field="units_latest" data-row="0">—</b>개입니다.</span></li>
+        <li><span data-l="en">Largest changes by product: <b data-draw="d_up1" data-source="sku_movers" data-field="up1" data-row="0">—</b> (<b data-draw="d_up1_pct" data-source="sku_movers" data-field="up1_pct" data-row="0">—</b>), <b data-draw="d_up2" data-source="sku_movers" data-field="up2" data-row="0">—</b> (<b data-draw="d_up2_pct" data-source="sku_movers" data-field="up2_pct" data-row="0">—</b>) and <b data-draw="d_down1" data-source="sku_movers" data-field="down1" data-row="0">—</b> (<b data-draw="d_down1_pct" data-source="sku_movers" data-field="down1_pct" data-row="0">—</b>).</span><span data-l="ko" lang="ko">제품별로 가장 크게 움직인 것: <b data-draw="d_up1" data-source="sku_movers" data-field="up1" data-row="0">—</b> (<b data-draw="d_up1_pct" data-source="sku_movers" data-field="up1_pct" data-row="0">—</b>), <b data-draw="d_up2" data-source="sku_movers" data-field="up2" data-row="0">—</b> (<b data-draw="d_up2_pct" data-source="sku_movers" data-field="up2_pct" data-row="0">—</b>), <b data-draw="d_down1" data-source="sku_movers" data-field="down1" data-row="0">—</b> (<b data-draw="d_down1_pct" data-source="sku_movers" data-field="down1_pct" data-row="0">—</b>).</span></li>
+      </ol>
+    </div>
+    <div class="wr-zone own" id="ops-notes"><span class="wr-tag own"><span data-l="en">You write</span><span data-l="ko" lang="ko">직접 작성</span></span>
+      <div class="wr-box" id="notes-ops">
+        <p class="wr-box-h"><span data-l="en">Key updates (from this week's slide)</span><span data-l="ko" lang="ko">주요 업데이트 (이번 주 슬라이드에서)</span></p>
+        <ul class="wr-list" data-draw="n_ops" data-source="notes"></ul>
+      </div>
+      <div class="wr-box" id="notes-ops-decisions">
+        <p class="wr-box-h"><span data-l="en">Decisions needed</span><span data-l="ko" lang="ko">필요한 결정</span></p>
+        <p class="wr-p"><span data-l="en">Each one becomes a row on the Decisions page and stays until it is closed.</span><span data-l="ko" lang="ko">한 건씩 결정사항 화면의 행이 되고, 끝날 때까지 남습니다.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wr-page" id="marketing" hidden>
+    <div class="wr-zone auto" id="marketing-numbers"><span class="wr-tag auto"><span data-l="en">Automatic</span><span data-l="ko" lang="ko">자동</span></span>
+      <div class="wr-cards" id="marketing-kpis">
+        <div class="wr-card" id="card-followers">
+          <span class="wr-label"><span data-l="en">Social followers</span><span data-l="ko" lang="ko">소셜 팔로워</span></span>
+          <span class="wr-num dash-skeleton" data-draw="m_followers" data-source="social_latest" data-field="followers_total" data-row="0">—</span>
+          <span class="wr-sub"><span data-l="en"><b data-draw="m_change" data-source="social_latest" data-field="follower_change" data-row="0">—</b> in the latest week</span><span data-l="ko" lang="ko">최근 주 <b data-draw="m_change" data-source="social_latest" data-field="follower_change" data-row="0">—</b></span></span>
+        </div>
+        <div class="wr-card" id="card-engagement">
+          <span class="wr-label"><span data-l="en">Engagement, latest week</span><span data-l="ko" lang="ko">참여도, 최근 주</span></span>
+          <span class="wr-num dash-skeleton" data-draw="m_engagement" data-source="social_latest" data-field="engagement" data-row="0">—</span>
+          <span class="wr-sub"><span data-l="en">The definition is to be confirmed with the owner.</span><span data-l="ko" lang="ko">정의는 담당자에게 확인이 필요합니다.</span></span>
+        </div>
+      </div>
+      <div class="wr-sec" id="marketing-followers">
+        <h2 class="wr-h"><span data-l="en">Follower total by week</span><span data-l="ko" lang="ko">주차별 팔로워 수</span></h2>
+        <div class="wr-chart dash-skeleton" id="chart-followers" data-draw="c_followers" data-source="social_weekly"></div>
+      </div>
+    </div>
+    <div class="wr-zone ai" id="marketing-analysis"><span class="wr-tag ai"><span data-l="en">Drafted</span><span data-l="ko" lang="ko">초안 제공</span></span>
+      <h2 class="wr-h"><span data-l="en">What the numbers say</span><span data-l="ko" lang="ko">숫자가 말하는 것</span></h2>
+      <ol class="wr-list">
+        <li><span data-l="en">Followers went from <b data-draw="d_foll_first" data-source="social_latest" data-field="first_followers" data-row="0">—</b> (<b data-draw="d_foll_first_week" data-source="social_latest" data-field="first_week" data-row="0">—</b>) to <b data-draw="d_foll_latest" data-source="social_latest" data-field="followers_total" data-row="0">—</b> (<b data-draw="d_foll_week" data-source="social_latest" data-field="week" data-row="0">—</b>).</span><span data-l="ko" lang="ko">팔로워는 <b data-draw="d_foll_first" data-source="social_latest" data-field="first_followers" data-row="0">—</b>명 (<b data-draw="d_foll_first_week" data-source="social_latest" data-field="first_week" data-row="0">—</b>)에서 <b data-draw="d_foll_latest" data-source="social_latest" data-field="followers_total" data-row="0">—</b>명 (<b data-draw="d_foll_week" data-source="social_latest" data-field="week" data-row="0">—</b>)이 되었습니다.</span></li>
+      </ol>
+    </div>
+    <div class="wr-zone own" id="marketing-notes"><span class="wr-tag own"><span data-l="en">You write</span><span data-l="ko" lang="ko">직접 작성</span></span>
+      <div class="wr-sec" id="marketing-items">
+        <h2 class="wr-h"><span data-l="en">Activations and affiliates</span><span data-l="ko" lang="ko">활동과 제휴</span></h2>
+        <div class="wr-tablewrap">
+          <table class="wr-table" id="marketing-table" data-source="marketing_items" data-row-key="item">
+            <thead><tr><th data-field="item"><span data-l="en">Item</span><span data-l="ko" lang="ko">항목</span></th><th data-field="status"><span data-l="en">Status</span><span data-l="ko" lang="ko">상태</span></th><th data-field="cost"><span data-l="en">Cost</span><span data-l="ko" lang="ko">비용</span></th></tr></thead>
+            <tbody data-draw="t_marketing"></tbody>
+          </table>
+        </div>
+        <p class="wr-note"><span data-l="en">Partners that receive product are on the Retail Partners page.</span><span data-l="ko" lang="ko">제품을 납품받는 곳은 납품처 화면에 있습니다.</span></p>
+      </div>
+      <div class="wr-box" id="notes-marketing">
+        <p class="wr-box-h"><span data-l="en">Notes (from this week's slide)</span><span data-l="ko" lang="ko">메모 (이번 주 슬라이드에서)</span></p>
+        <ul class="wr-list" data-draw="n_marketing" data-source="notes"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wr-page" id="decisions" hidden>
+    <div class="wr-zone own" id="decisions-zone"><span class="wr-tag own"><span data-l="en">You write</span><span data-l="ko" lang="ko">직접 작성</span></span>
+      <h2 class="wr-h"><span data-l="en">Decisions and actions needed</span><span data-l="ko" lang="ko">필요한 결정과 조치</span></h2>
+      <p class="wr-p"><span data-l="en">Each decision keeps its row until it is closed, so the next report shows what was decided and what is still open.</span><span data-l="ko" lang="ko">결정사항은 끝날 때까지 행으로 남아서, 다음 보고서에서 무엇이 결정됐고 무엇이 남았는지 볼 수 있습니다.</span></p>
+      <div class="wr-tablewrap">
+        <table class="wr-table" id="decisions-table" data-source="decisions" data-row-key="n">
+          <thead><tr><th data-field="n">No.</th><th data-field="decision"><span data-l="en">Decision or action</span><span data-l="ko" lang="ko">결정 또는 조치</span></th><th data-field="raised_by"><span data-l="en">Raised by</span><span data-l="ko" lang="ko">올린 사람</span></th><th data-field="status"><span data-l="en">Status</span><span data-l="ko" lang="ko">상태</span></th><th data-field="owner"><span data-l="en">Owner</span><span data-l="ko" lang="ko">담당</span></th><th data-field="due"><span data-l="en">Due</span><span data-l="ko" lang="ko">기한</span></th></tr></thead>
+          <tbody data-draw="t_decisions"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <details class="wr-details" id="about">
+    <summary><span data-l="en">How this draft was made</span><span data-l="ko" lang="ko">이 초안을 만든 방법</span></summary>
+    <ol>
+      <li><span data-l="en">The numbers and notes come from the Haroutine WOW Report 2026 slides, Aug 31 to Nov 29, 2026, typed in for this draft.</span><span data-l="ko" lang="ko">숫자와 메모는 Haroutine WOW Report 2026 슬라이드(2026년 8/31~11/29)에서 이 초안용으로 옮겨 적었습니다.</span></li>
+      <li><span data-l="en">Weekly sales totals are Amazon plus Shopify, added up here.</span><span data-l="ko" lang="ko">주간 총매출은 Amazon과 Shopify를 여기서 더한 값입니다.</span></li>
+      <li><span data-l="en">Weeks without a report are left blank in the charts.</span><span data-l="ko" lang="ko">보고가 없는 주는 차트에서 비워 두었습니다.</span></li>
+      <li><span data-l="en">Empty cells marked "To be filled" have no source yet.</span><span data-l="ko" lang="ko">"입력 예정"으로 표시된 빈 칸은 아직 원본이 없습니다.</span></li>
+      <li><span data-l="en">Next step: the page reads directly from data the team already keeps. Subscriptions and Amazon weekly sales were checked against Michael's sheets for Nov 23 to Nov 29 and came out the same as the slide. Amazon PPC ROAS is not connected yet.</span><span data-l="ko" lang="ko">다음 단계: 팀이 이미 관리하는 데이터를 화면이 직접 읽습니다. 구독과 Amazon 주간 매출은 11/23~11/29 주차를 Michael의 시트와 대조했고 슬라이드와 같게 나왔습니다. Amazon PPC ROAS는 아직 연결되지 않았습니다.</span></li>
+    </ol>
+  </details>
+</div>
+
+</div>
+<script src="d3.min.js"></script>
+<script>
+(function(){
+ var DS={"weekly": [{"week_start": "2026-08-31", "week": "Aug 31-Sep 6", "amazon": "9980", "shopify": "3787", "roas": "0.76", "new_subs": "15", "unsubs": "10", "active_subs": "252"}, {"week_start": "2026-09-07", "week": "Sep 7-13", "amazon": "9592", "shopify": "4000", "roas": "0.77", "new_subs": "20", "unsubs": "6", "active_subs": "266"}, {"week_start": "2026-09-14", "week": "Sep 14-20", "amazon": "8963", "shopify": "3588", "roas": "0.85", "new_subs": "21", "unsubs": "9", "active_subs": "278"}, {"week_start": "2026-09-21", "week": "Sep 21-27", "amazon": "9016", "shopify": "2555", "roas": "0.68", "new_subs": "14", "unsubs": "7", "active_subs": "285"}, {"week_start": "2026-09-28", "week": "Sep 28-Oct 4", "amazon": "9572", "shopify": "5008", "roas": "0.52", "new_subs": "24", "unsubs": "18", "active_subs": "291"}, {"week_start": "2026-10-05", "week": "Oct 5-11", "amazon": "13400", "shopify": "3942", "roas": "0.83", "new_subs": "12", "unsubs": "12", "active_subs": "296"}, {"week_start": "2026-10-19", "week": "Oct 19-25", "amazon": "8919", "shopify": "3798", "roas": "0.49", "new_subs": "18", "unsubs": "10", "active_subs": "305"}, {"week_start": "2026-10-26", "week": "Oct 26-Nov 1", "amazon": "8972", "shopify": "3944", "roas": "0.77", "new_subs": "21", "unsubs": "8", "active_subs": "317"}, {"week_start": "2026-11-02", "week": "Nov 2-8", "amazon": "8558", "shopify": "3039", "roas": "1.02", "new_subs": "13", "unsubs": "11", "active_subs": "317"}, {"week_start": "2026-11-09", "week": "Nov 9-15", "amazon": "8287", "shopify": "2701", "roas": "1.11", "new_subs": "11", "unsubs": "11", "active_subs": "320"}, {"week_start": "2026-11-23", "week": "Nov 23-29", "amazon": "8910", "shopify": "5738", "roas": "0.93", "new_subs": "22", "unsubs": "13", "active_subs": "330"}], "sales_table": [{"channel": "Amazon", "monthly_plan": "50000", "weekly_actual": "8910", "mtd": "36861", "mtd_pct": "74", "ytd": "651293", "as_of": "2026-11-29"}, {"channel": "Shopify", "monthly_plan": "25000", "weekly_actual": "5738", "mtd": "15454", "mtd_pct": "62", "ytd": "114018", "as_of": "2026-11-29"}, {"channel": "Total", "monthly_plan": "75000", "weekly_actual": "14648", "mtd": "52315", "mtd_pct": "70", "ytd": "765311", "as_of": "2026-11-29"}], "units_weekly": [{"week_start": "2026-08-31", "week": "Aug 31-Sep 6", "units": "496", "basis": "That week's report"}, {"week_start": "2026-09-07", "week": "Sep 7-13", "units": "439", "basis": "That week's report"}, {"week_start": "2026-09-14", "week": "Sep 14-20", "units": "404", "basis": "That week's report"}, {"week_start": "2026-09-21", "week": "Sep 21-27", "units": "352", "basis": "That week's report"}, {"week_start": "2026-09-28", "week": "Sep 28-Oct 4", "units": "453", "basis": "That week's report"}, {"week_start": "2026-10-05", "week": "Oct 5-11", "units": "566", "basis": "That week's report"}, {"week_start": "2026-10-19", "week": "Oct 19-25", "units": "379", "basis": "Prior-week figure in the next report"}, {"week_start": "2026-10-26", "week": "Oct 26-Nov 1", "units": "385", "basis": "That week's report"}, {"week_start": "2026-11-02", "week": "Nov 2-8", "units": "348", "basis": "That week's report"}, {"week_start": "2026-11-16", "week": "Nov 16-22", "units": "422", "basis": "Prior-week figure in the next report"}, {"week_start": "2026-11-23", "week": "Nov 23-29", "units": "510", "basis": "That week's report"}], "social_weekly": [{"week_start": "2026-08-31", "week": "Aug 31-Sep 6", "followers_total": "8410", "follower_change": "115", "engagement": null}, {"week_start": "2026-09-07", "week": "Sep 7-13", "followers_total": "8410", "follower_change": "115", "engagement": null}, {"week_start": "2026-09-14", "week": "Sep 14-20", "followers_total": "8958", "follower_change": "21", "engagement": null}, {"week_start": "2026-09-21", "week": "Sep 21-27", "followers_total": "8958", "follower_change": "21", "engagement": null}, {"week_start": "2026-09-28", "week": "Sep 28-Oct 4", "followers_total": "8958", "follower_change": "21", "engagement": null}, {"week_start": "2026-10-05", "week": "Oct 5-11", "followers_total": "9125", "follower_change": "97", "engagement": "132"}, {"week_start": "2026-10-19", "week": "Oct 19-25", "followers_total": "9125", "follower_change": "97", "engagement": "132"}, {"week_start": "2026-10-26", "week": "Oct 26-Nov 1", "followers_total": "9173", "follower_change": "9", "engagement": null}, {"week_start": "2026-11-02", "week": "Nov 2-8", "followers_total": "9288", "follower_change": "142", "engagement": "150"}, {"week_start": "2026-11-09", "week": "Nov 9-15", "followers_total": "9288", "follower_change": "142", "engagement": "150"}, {"week_start": "2026-11-23", "week": "Nov 23-29", "followers_total": "9288", "follower_change": "-1", "engagement": "87"}], "ops_latest": [{"week": "Nov 23-29", "units": 510, "prev_units": 422, "wow_pct": 20.9, "mtd_vs_prior_month_pct": -10, "mtd_vs_plan_pct": -32, "amc_jar_cover_weeks": 48, "expired_units": 7804, "disposal_cost": 1238, "storage_cost_month": 200, "writeoff_2026_k": 89, "potential_writeoff_2027_k": 39}], "sku_wow": [{"sku": "Magnesium", "wow_pct": 82}, {"sku": "Beauty Hydration", "wow_pct": 71}, {"sku": "AMC packets", "wow_pct": 46}, {"sku": "Marine Collagen sticks", "wow_pct": 36}, {"sku": "Glutathione", "wow_pct": 17}, {"sku": "AMC Jar", "wow_pct": 15}, {"sku": "NMN", "wow_pct": 6}, {"sku": "Vit C SF gummies pouch", "wow_pct": -18}, {"sku": "Vit C Tablets", "wow_pct": -40}], "channel_latest": [{"week": "Nov 23-29", "amazon_wow_pct": -18, "shopify_wow_pct": 53, "sessions": 1352, "conversion_pct": 3.77, "prev_conversion_pct": 1.63}], "partners": [{"partner": "Playlab Beauty", "status": "Launched 12/1 (collaborative posts)", "next_step": "January: plan co-hosted event", "units_delivered": "", "invoice_amount": "", "payment_due": "", "paid_on": "", "units_sold": "", "status_ko": "12/1 론칭 (공동 게시물)", "next_step_ko": "1월: 공동 주최 행사 기획"}, {"partner": "Soko Glam", "status": "Waiting for PO", "next_step": "Launch Jan 2027; go-live checklist; prepare 2k simplified sample packs for GWP", "units_delivered": "", "invoice_amount": "", "payment_due": "", "paid_on": "", "units_sold": "", "status_ko": "PO 대기 중", "next_step_ko": "2027년 1월 론칭; 오픈 체크리스트; GWP용 간소화 샘플팩 2천 개 준비"}, {"partner": "Sunlife Organics", "status": "23 locations; each store will place individual POs", "next_step": "", "units_delivered": "", "invoice_amount": "", "payment_due": "", "paid_on": "", "units_sold": "", "status_ko": "23개 매장; 매장별로 개별 PO 발주", "next_step_ko": ""}, {"partner": "Laurel Supply", "status": "Proposed $1500/sku/month", "next_step": "Revisit in Spring/Summer", "units_delivered": "", "invoice_amount": "", "payment_due": "", "paid_on": "", "units_sold": "", "status_ko": "SKU당 월 $1500 제안", "next_step_ko": "봄/여름에 재검토"}], "marketing_items": [{"item": "Sukoshi x Kollab pop-up", "status": "12/7-1/31 (2 week windows)", "cost": "$8k for standard, only in Dec; $12k for upgraded placement", "status_ko": "12/7~1/31 (2주 단위)", "cost_ko": "기본 $8k (12월만); 업그레이드 위치 $12k"}, {"item": "Kollab pop-up schedule", "status": "Jan: East LA; Feb: Miami", "cost": "", "status_ko": "1월 East LA; 2월 Miami", "cost_ko": ""}, {"item": "Expo West 2027", "status": "New design quoted", "cost": "", "status_ko": "새 디자인 견적 받음", "cost_ko": ""}, {"item": "MedSpa gifting", "status": "Work on 'postcard deck'", "cost": "", "status_ko": "'postcard deck' 작업 중", "cost_ko": ""}, {"item": "TRYBE affiliate", "status": "11 submissions this week; 7 new influencers joined this week", "cost": "", "status_ko": "이번 주 제출 11건; 신규 인플루언서 7명 합류", "cost_ko": ""}, {"item": "TikTok creators", "status": "5 completed (ran ads during BFCM); 4 in progress; 3 in review", "cost": "", "status_ko": "완료 5건 (BFCM 기간 광고 집행); 진행 중 4건; 검토 중 3건", "cost_ko": ""}], "decisions": [{"n": 1, "decision": "Finalize the AMC Jar relabeling plan.", "raised_by": "Product & Ops", "status": "", "owner": "", "due": "", "decision_ko": "AMC Jar 재라벨 계획 확정"}, {"n": 2, "decision": "Approve disposal of the 7,804 expired units currently at the 3PL.", "raised_by": "Product & Ops", "status": "", "owner": "", "due": "", "decision_ko": "현재 3PL에 있는 만료 재고 7,804개 폐기 승인"}, {"n": 3, "decision": "Decide whether to keep the corrected Beauty Hydration flavor or pursue an additional upgrade.", "raised_by": "Product & Ops", "status": "", "owner": "", "due": "", "decision_ko": "수정된 Beauty Hydration 맛을 유지할지, 추가 개선을 할지 결정"}, {"n": 4, "decision": "Continue moving the prioritized 2027 formulas into sampling and cost evaluation.", "raised_by": "Product & Ops", "status": "", "owner": "", "due": "", "decision_ko": "2027년 우선 포뮬러의 샘플링과 원가 평가 계속 진행"}, {"n": 5, "decision": "Review WOOREE Bio's import-efficiency analysis and identify actionable improvements.", "raised_by": "Product & Ops", "status": "", "owner": "", "due": "", "decision_ko": "우리바이오의 수입 효율 분석을 검토하고 실행 가능한 개선점 도출"}], "notes": [{"section": "amazon", "kind": "why", "note": "Spend has been on a decline. Mainly focusing on optimization.", "note_ko": "광고비 지출이 줄고 있습니다. 최적화에 주로 집중하고 있습니다."}, {"section": "amazon", "kind": "plan", "note": "Reverted images. Working on updating to new ones.", "note_ko": "이미지를 이전 버전으로 되돌렸습니다. 새 이미지로 교체 작업 중입니다."}, {"section": "amazon", "kind": "plan", "note": "Friends & Family program on hold. Start in January.", "note_ko": "Friends & Family 프로그램은 보류 중이며 1월에 시작합니다."}, {"section": "amazon", "kind": "plan", "note": "Axis Brands - Onboarding meeting on Thursday 7am", "note_ko": "Axis Brands: 목요일 오전 7시 온보딩 미팅"}, {"section": "amazon", "kind": "plan", "note": "Goal to reverse the trend, first 30 days will be a reset and shifting the trend up.", "note_ko": "목표는 추세 반전입니다. 첫 30일은 재정비 후 추세를 올리는 기간입니다."}, {"section": "shopify", "kind": "why", "note": "Black Friday week set a 2026 sales high at $5,737.90, up 52.6% from the prior week.", "note_ko": "블랙프라이데이 주간에 2026년 최고 매출 $5,737.90를 기록했습니다. 전주 대비 52.6% 증가입니다."}, {"section": "shopify", "kind": "why", "note": "Subscriptions rebounded after three weeks of slowing acquisition (13 → 11 → 10 → 22).", "note_ko": "신규 구독이 3주간 둔화된 뒤 반등했습니다 (13 → 11 → 10 → 22)."}, {"section": "shopify", "kind": "plan", "note": "SEO/LLM: Strategizing on K-Wellness", "note_ko": "SEO/LLM: K-Wellness 전략 수립 중"}, {"section": "shopify", "kind": "plan", "note": "Snappic: Next steps is to build a creator community.", "note_ko": "Snappic: 다음 단계는 크리에이터 커뮤니티 구축입니다."}, {"section": "ops", "kind": "update", "note": "Beauty Hydration has cleared. The latest reorder is now released, closing the extended FDA hold.", "note_ko": "Beauty Hydration 보류가 해제되었습니다. 최근 재주문분이 풀리면서 장기간 이어진 FDA 보류가 끝났습니다."}, {"section": "ops", "kind": "update", "note": "AMC labeling correction is now the main quality follow-up. Approximately 936 units at AWI and 972 units in Houston need confirmation on the relabeling process.", "note_ko": "AMC 라벨 수정이 현재 가장 중요한 품질 후속 건입니다. AWI 약 936개, Houston 약 972개의 재라벨 절차 확인이 필요합니다."}, {"section": "ops", "kind": "update", "note": "Flexport's first AMC shipment has cleared FDA and Customs. The 6,012-unit AMC Jar shipment is at LA Port awaiting pickup, with current ETA to Compton around December 3.", "note_ko": "Flexport의 첫 AMC 선적분이 FDA와 세관을 통과했습니다. AMC Jar 6,012개는 LA 항에서 픽업 대기 중이며 Compton 도착 예정은 12월 3일경입니다."}, {"section": "ops", "kind": "update", "note": "No current OOS risk. Inventory remains healthy across the portfolio.", "note_ko": "현재 품절 위험은 없습니다. 전 제품 재고가 양호합니다."}, {"section": "ops", "kind": "update", "note": "2027 roadmap development continues to progress.", "note_ko": "2027 로드맵 개발이 계속 진행 중입니다."}, {"section": "marketing", "kind": "note", "note": "PLAYLAB BEAUTY: 12/1 launched (collaborative posts)", "note_ko": "PLAYLAB BEAUTY: 12/1 론칭 (공동 게시물)"}, {"section": "marketing", "kind": "note", "note": "MedSpa gifting: work on 'postcard deck'", "note_ko": "MedSpa 기프팅: 'postcard deck' 작업 중"}, {"section": "marketing", "kind": "note", "note": "Kollab pop-up schedule: Jan: East LA, Feb: Miami", "note_ko": "Kollab 팝업 일정: 1월 East LA, 2월 Miami"}]}, calcs={}, cache={}, draws={};
+ window.dash={colors:['#1f6f8b','#e0903a','#7a5cc0'],
+  data:function(id){ if(DS[id]) return {status:'ok',data:DS[id]}; if(calcs[id]){ if(!(id in cache)){ cache[id]=calcs[id].fn.apply(null,calcs[id].inputs.map(function(i){return window.dash.data(i).data;})); } return {status:'ok',data:cache[id]}; } return {status:'missing',data:[]}; },
+  calc:function(id,o){calcs[id]=o;}, draw:function(n,fn){ if(fn) draws[n]=fn; else run(n); }, onData:function(fn){fn();}, setLink:function(id){ try{ history.replaceState(null,'','#'+id); }catch(e){} }, params:function(){return {};}};
+ function run(n){ if(!draws[n]) return; document.querySelectorAll('[data-draw="'+n+'"]').forEach(function(el){ if(el.closest('[hidden]')) return; draws[n](el); }); }
+ window.__runAll=function(){ Object.keys(draws).forEach(run); };
+})();
+</script>
+<script>
+(function () {
+  var P = d3.utcParse('%Y-%m-%d');
+  var DAY = 864e5;
+  var f$ = d3.format('$,.0f');
+  var fN = d3.format(',.0f');
+  var fR = d3.format('.2f');
+  var fK = function (v) { return '$' + d3.format('.1f')(v / 1000) + 'K'; };
+  var pct0 = function (v) { return d3.format('.0f')(v) + '%'; };
+  var pct2 = function (v) { return d3.format('.2f')(v) + '%'; };
+  var signed = function (v) { return (v > 0 ? '+' : '') + String(v) + '%'; };
+  var fTick = d3.utcFormat('%b %-d');
+
+  var root = document.getElementById('dash-root') || document;
+  var LANG = 'en';
+  function w(en, ko) { return LANG === 'ko' ? ko : en; }
+
+
+  dash.calc('weeks', {
+    inputs: ['weekly'],
+    title: 'Weekly numbers with totals',
+    description: 'Each reported week, with Amazon and Shopify sales added into a total and net subscriptions worked out.',
+    fn: (weekly) => weekly.map((r) => ({
+      week_start: r.week_start,
+      week: r.week,
+      amazon: +r.amazon,
+      shopify: +r.shopify,
+      total: +r.amazon + +r.shopify,
+      roas: +r.roas,
+      new_subs: +r.new_subs,
+      unsubs: +r.unsubs,
+      net_subs: +r.new_subs - +r.unsubs,
+      active_subs: +r.active_subs
+    }))
+  });
+
+  dash.calc('latest', {
+    inputs: ['weekly'],
+    title: 'Latest week',
+    description: 'The most recent reported week. Total is Amazon plus Shopify. The previous ROAS is from the report before it.',
+    fn: (weekly) => {
+      const rows = weekly.slice().sort((a, b) => (a.week_start < b.week_start ? -1 : 1));
+      if (rows.length < 2) return [];
+      const cur = rows[rows.length - 1];
+      const prev = rows[rows.length - 2];
+      return [{
+        week: cur.week,
+        amazon: +cur.amazon,
+        shopify: +cur.shopify,
+        total: +cur.amazon + +cur.shopify,
+        roas: +cur.roas,
+        prev_roas: +prev.roas,
+        active_subs: +cur.active_subs,
+        new_subs: +cur.new_subs,
+        unsubs: +cur.unsubs
+      }];
+    }
+  });
+
+  dash.calc('projection', {
+    inputs: ['sales_table'],
+    title: 'Month-end projection at the current pace',
+    description: 'Month-to-date sales divided by days elapsed, times days in the month, compared with the monthly plan.',
+    fn: (sales_table) => sales_table.map((r) => {
+      const d = new Date(r.as_of + 'T00:00:00Z');
+      const day = d.getUTCDate();
+      const days = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0)).getUTCDate();
+      const projected = Math.round((+r.mtd / day) * days);
+      return {
+        channel: r.channel,
+        day: day,
+        days_in_month: days,
+        projected: projected,
+        projected_pct: Math.round((projected / +r.monthly_plan) * 100)
+      };
+    })
+  });
+
+  dash.calc('counts', {
+    inputs: ['decisions', 'partners'],
+    title: 'Decisions listed and retail partner data',
+    description: 'How many decisions are listed, how many retail partners, and how many of those partners have delivery figures.',
+    fn: (decisions, partners) => [{
+      decisions: decisions.length,
+      partners: partners.length,
+      partners_with_data: partners.filter((p) => p.units_delivered !== '' && p.units_delivered != null).length
+    }]
+  });
+
+  dash.calc('social_latest', {
+    inputs: ['social_weekly'],
+    title: 'Social numbers, first and latest week',
+    description: 'The most recent reported week of follower and engagement figures, with the first reported week beside it.',
+    fn: (social_weekly) => {
+      const rows = social_weekly.slice().sort((a, b) => (a.week_start < b.week_start ? -1 : 1));
+      if (!rows.length) return [];
+      const cur = rows[rows.length - 1];
+      const first = rows[0];
+      return [{
+        week: cur.week,
+        followers_total: +cur.followers_total,
+        follower_change: +cur.follower_change,
+        engagement: cur.engagement === '' || cur.engagement == null ? null : +cur.engagement,
+        first_week: first.week,
+        first_followers: +first.followers_total
+      }];
+    }
+  });
+
+  dash.calc('unit_pace', {
+    inputs: ['ops_latest'],
+    title: 'Units month to date as a share of the unit plan',
+    description: '100% plus the month-to-date gap against the unit plan, so a gap of -32% reads as 68% of plan.',
+    fn: (ops_latest) => ops_latest.map((r) => ({ week: r.week, units_plan_pct: 100 + +r.mtd_vs_plan_pct }))
+  });
+
+  dash.calc('sales_ranges', {
+    inputs: ['weekly'],
+    title: 'ROAS range and subscriber growth across reported weeks',
+    description: 'The lowest and highest weekly Amazon PPC ROAS with their weeks, and active subscribers in the first and latest reported week.',
+    fn: (weekly) => {
+      const rows = weekly.slice().sort((a, b) => (a.week_start < b.week_start ? -1 : 1));
+      if (!rows.length) return [];
+      let lo = rows[0], hi = rows[0];
+      rows.forEach((r) => { if (+r.roas < +lo.roas) lo = r; if (+r.roas > +hi.roas) hi = r; });
+      const first = rows[0], cur = rows[rows.length - 1];
+      return [{
+        roas_min: +lo.roas, roas_min_week: lo.week,
+        roas_max: +hi.roas, roas_max_week: hi.week,
+        roas_latest: +cur.roas,
+        subs_first: +first.active_subs, subs_first_week: first.week,
+        subs_latest: +cur.active_subs
+      }];
+    }
+  });
+
+  dash.calc('unit_ranges', {
+    inputs: ['units_weekly'],
+    title: 'Lowest and highest weekly units',
+    description: 'The lowest and highest weekly unit totals with their weeks, and the latest week.',
+    fn: (units_weekly) => {
+      const rows = units_weekly.slice().sort((a, b) => (a.week_start < b.week_start ? -1 : 1));
+      if (!rows.length) return [];
+      let lo = rows[0], hi = rows[0];
+      rows.forEach((r) => { if (+r.units < +lo.units) lo = r; if (+r.units > +hi.units) hi = r; });
+      const cur = rows[rows.length - 1];
+      return [{ units_min: +lo.units, units_min_week: lo.week, units_max: +hi.units, units_max_week: hi.week, units_latest: +cur.units }];
+    }
+  });
+
+  dash.calc('sku_movers', {
+    inputs: ['sku_wow'],
+    title: 'Products that moved most',
+    description: 'The two largest week-over-week increases and the largest decrease among the listed products.',
+    fn: (sku_wow) => {
+      const rows = sku_wow.slice().sort((a, b) => +b.wow_pct - +a.wow_pct);
+      if (rows.length < 3) return [];
+      const last = rows[rows.length - 1];
+      return [{ up1: rows[0].sku, up1_pct: +rows[0].wow_pct, up2: rows[1].sku, up2_pct: +rows[1].wow_pct, down1: last.sku, down1_pct: +last.wow_pct }];
+    }
+  });
+
+  root.querySelectorAll('[data-swatch]').forEach(function (s) {
+    s.style.background = dash.colors[+s.getAttribute('data-swatch')] || dash.colors[0];
+  });
+
+  function rowsOf(g) { return g.status === 'ok' && Array.isArray(g.data) ? g.data : []; }
+  function blank(v) { return v == null || v === '' || (typeof v === 'number' && isNaN(v)); }
+
+  function text(name, id, pick, fmt, after) {
+    dash.draw(name, function (el) {
+      var g = dash.data(id);
+      if (g.status === 'loading') return;
+      el.classList.remove('dash-skeleton');
+      var v = pick(rowsOf(g));
+      el.textContent = blank(v) ? '—' : fmt(v);
+      if (after) after(el, blank(v) ? null : v);
+    });
+  }
+  function first(field, numeric) {
+    return function (rows) { var r = rows[0]; if (!r || blank(r[field])) return null; return numeric ? +r[field] : r[field]; };
+  }
+  function byChannel(name, field) {
+    return function (rows) { var r = rows.find(function (x) { return x.channel === name; }); return r && !blank(r[field]) ? +r[field] : null; };
+  }
+  function goodUp(el, v) { el.style.color = v == null || v === 0 ? '' : (v > 0 ? 'var(--color-ok)' : 'var(--color-bad)'); }
+
+  // Summary
+  text('s_week', 'latest', first('week'), String);
+  text('s_total', 'latest', first('total', true), f$);
+  text('s_mtd_pct', 'sales_table', byChannel('Total', 'mtd_pct'), pct0);
+  text('k_total', 'latest', first('total', true), f$);
+  text('k_amz', 'latest', first('amazon', true), f$);
+  text('k_shop', 'latest', first('shopify', true), f$);
+  text('k_mtd_pct', 'sales_table', byChannel('Total', 'mtd_pct'), pct0);
+  text('k_mtd', 'sales_table', byChannel('Total', 'mtd'), f$);
+  text('k_plan', 'sales_table', byChannel('Total', 'monthly_plan'), f$);
+  text('k_proj_pct', 'projection', byChannel('Total', 'projected_pct'), pct0);
+  text('k_proj', 'projection', byChannel('Total', 'projected'), f$);
+  text('k_roas', 'latest', first('roas', true), fR);
+  text('k_prev_roas', 'latest', first('prev_roas', true), fR);
+  text('k_units', 'ops_latest', first('units', true), fN);
+  text('k_units_wow', 'ops_latest', first('wow_pct', true), signed, goodUp);
+  text('k_active', 'latest', first('active_subs', true), fN);
+  text('k_new', 'latest', first('new_subs', true), fN);
+  text('k_unsubs', 'latest', first('unsubs', true), fN);
+  text('a_proj', 'projection', byChannel('Total', 'projected'), f$);
+  text('a_proj_pct', 'projection', byChannel('Total', 'projected_pct'), pct0);
+  text('a_plan', 'sales_table', byChannel('Total', 'monthly_plan'), f$);
+  text('a_day', 'projection', byChannel('Total', 'day'), fN);
+  text('a_days', 'projection', byChannel('Total', 'days_in_month'), fN);
+  text('a_shop_wow', 'channel_latest', first('shopify_wow_pct', true), signed);
+  text('a_sessions', 'channel_latest', first('sessions', true), fN);
+  text('a_conv_prev', 'channel_latest', first('prev_conversion_pct', true), pct2);
+  text('a_conv', 'channel_latest', first('conversion_pct', true), pct2);
+  text('a_amz_wow', 'channel_latest', first('amazon_wow_pct', true), signed);
+  text('a_roas_prev', 'latest', first('prev_roas', true), fR);
+  text('a_roas', 'latest', first('roas', true), fR);
+  text('a_units_pct', 'unit_pace', first('units_plan_pct', true), pct0);
+  text('a_sales_plan', 'sales_table', byChannel('Total', 'mtd_pct'), pct0);
+  text('c_decisions', 'counts', first('decisions', true), fN);
+  text('c_partners', 'counts', first('partners', true), fN);
+  text('c_partners_data', 'counts', first('partners_with_data', true), fN);
+  // Retail partners page
+  text('rp_partners', 'counts', first('partners', true), fN);
+  text('rp_partners_data', 'counts', first('partners_with_data', true), fN);
+  // Sales analysis
+  text('d_roas_min', 'sales_ranges', first('roas_min', true), fR);
+  text('d_roas_min_week', 'sales_ranges', first('roas_min_week'), String);
+  text('d_roas_max', 'sales_ranges', first('roas_max', true), fR);
+  text('d_roas_max_week', 'sales_ranges', first('roas_max_week'), String);
+  text('d_roas_latest', 'sales_ranges', first('roas_latest', true), fR);
+  text('d_subs_first', 'sales_ranges', first('subs_first', true), fN);
+  text('d_subs_first_week', 'sales_ranges', first('subs_first_week'), String);
+  text('d_subs_latest', 'sales_ranges', first('subs_latest', true), fN);
+  // Product & Ops
+  text('o_units', 'ops_latest', first('units', true), fN);
+  text('o_units_wow', 'ops_latest', first('wow_pct', true), signed, goodUp);
+  text('o_prev_units', 'ops_latest', first('prev_units', true), fN);
+  text('o_vs_plan', 'ops_latest', first('mtd_vs_plan_pct', true), signed, goodUp);
+  text('o_vs_prior', 'ops_latest', first('mtd_vs_prior_month_pct', true), signed);
+  text('o_cover', 'ops_latest', first('amc_jar_cover_weeks', true), fN);
+  text('o_expired', 'ops_latest', first('expired_units', true), fN);
+  text('o_disposal', 'ops_latest', first('disposal_cost', true), f$);
+  text('o_storage', 'ops_latest', first('storage_cost_month', true), f$);
+  text('o_writeoff', 'ops_latest', first('writeoff_2026_k', true), fN);
+  text('o_potential', 'ops_latest', first('potential_writeoff_2027_k', true), fN);
+  text('d_units_min', 'unit_ranges', first('units_min', true), fN);
+  text('d_units_min_week', 'unit_ranges', first('units_min_week'), String);
+  text('d_units_max', 'unit_ranges', first('units_max', true), fN);
+  text('d_units_max_week', 'unit_ranges', first('units_max_week'), String);
+  text('d_units_latest', 'unit_ranges', first('units_latest', true), fN);
+  text('d_up1', 'sku_movers', first('up1'), String);
+  text('d_up1_pct', 'sku_movers', first('up1_pct', true), signed);
+  text('d_up2', 'sku_movers', first('up2'), String);
+  text('d_up2_pct', 'sku_movers', first('up2_pct', true), signed);
+  text('d_down1', 'sku_movers', first('down1'), String);
+  text('d_down1_pct', 'sku_movers', first('down1_pct', true), signed);
+  // Marketing
+  text('m_followers', 'social_latest', first('followers_total', true), fN);
+  text('m_change', 'social_latest', first('follower_change', true), function (v) { return (v > 0 ? '+' : '') + fN(v); });
+  text('m_engagement', 'social_latest', first('engagement', true), fN);
+  text('d_foll_first', 'social_latest', first('first_followers', true), fN);
+  text('d_foll_first_week', 'social_latest', first('first_week'), String);
+  text('d_foll_latest', 'social_latest', first('followers_total', true), fN);
+  text('d_foll_week', 'social_latest', first('week'), String);
+
+  function message(el, words) {
+    var p = document.createElement('p');
+    p.className = 'wr-msg';
+    p.textContent = words;
+    el.replaceChildren(p);
+  }
+
+  // Lists and tables show the Korean wording of a row when the reader picked Korean and the row has one.
+  var LANG_DRAWS = [];
+  function loc(r, field) {
+    var k = r[field + '_ko'];
+    return LANG === 'ko' && !blank(k) ? k : r[field];
+  }
+
+  function list(name, id, keep, field) {
+    LANG_DRAWS.push(name);
+    dash.draw(name, function (ul) {
+      var g = dash.data(id);
+      if (g.status === 'loading') return;
+      var rows = rowsOf(g).filter(keep);
+      ul.replaceChildren();
+      if (g.status === 'error') { var e = document.createElement('li'); e.textContent = w("This list couldn't load.", '목록을 불러오지 못했습니다.'); ul.append(e); return; }
+      rows.forEach(function (r) { var li = document.createElement('li'); li.textContent = String(loc(r, field)); ul.append(li); });
+    });
+  }
+  function notes(sections, kind) {
+    return function (r) { return sections.indexOf(r.section) >= 0 && (!kind || r.kind === kind); };
+  }
+  list('n_sales_why', 'notes', notes(['amazon', 'shopify'], 'why'), 'note');
+  list('n_sales_plan', 'notes', notes(['amazon', 'shopify'], 'plan'), 'note');
+  list('n_ops', 'notes', notes(['ops']), 'note');
+  list('n_marketing', 'notes', notes(['marketing']), 'note');
+  list('l_decisions', 'decisions', function () { return true; }, 'decision');
+
+  function table(name, id, cols, rowClass) {
+    LANG_DRAWS.push(name);
+    dash.draw(name, function (tb) {
+      var g = dash.data(id);
+      if (g.status === 'loading') return;
+      var rows = rowsOf(g);
+      tb.replaceChildren();
+      if (g.status === 'error' || !rows.length) {
+        var tr0 = document.createElement('tr');
+        var td0 = document.createElement('td');
+        td0.colSpan = cols.length; td0.className = 'wr-left';
+        td0.textContent = g.status === 'error' ? w("This table couldn't load.", '표를 불러오지 못했습니다.') : '—';
+        tr0.append(td0); tb.append(tr0);
+        return;
+      }
+      rows.forEach(function (r) {
+        var tr = document.createElement('tr');
+        if (rowClass) { var c = rowClass(r); if (c) tr.className = c; }
+        cols.forEach(function (col) {
+          var td = document.createElement('td');
+          var v = col.fmt ? r[col.f] : loc(r, col.f);
+          var cls = [];
+          if (col.left) cls.push('wr-left');
+          if (col.wrap) cls.push('wr-cellwrap');
+          if (blank(v)) { td.textContent = col.empty ? w('To be filled', '입력 예정') : '—'; cls.push('wr-empty'); }
+          else td.textContent = col.fmt ? col.fmt(+v) : String(v);
+          if (cls.length) td.className = cls.join(' ');
+          tr.append(td);
+        });
+        tb.append(tr);
+      });
+    });
+  }
+  var totalRow = function (r) { return r.channel === 'Total' ? 'wr-total' : ''; };
+  table('t_sales', 'sales_table', [
+    { f: 'channel', left: true }, { f: 'monthly_plan', fmt: f$ }, { f: 'weekly_actual', fmt: f$ },
+    { f: 'mtd', fmt: f$ }, { f: 'mtd_pct', fmt: pct0 }, { f: 'ytd', fmt: f$ }
+  ], totalRow);
+  table('t_proj', 'projection', [
+    { f: 'channel', left: true }, { f: 'projected', fmt: f$ }, { f: 'projected_pct', fmt: pct0 }
+  ], totalRow);
+  table('t_partners', 'partners', [
+    { f: 'partner', left: true }, { f: 'status', left: true, wrap: true, empty: true }, { f: 'next_step', left: true, wrap: true, empty: true },
+    { f: 'units_delivered', empty: true }, { f: 'invoice_amount', empty: true }, { f: 'payment_due', empty: true },
+    { f: 'paid_on', empty: true }, { f: 'units_sold', empty: true }
+  ]);
+  table('t_marketing', 'marketing_items', [
+    { f: 'item', left: true }, { f: 'status', left: true, wrap: true, empty: true }, { f: 'cost', left: true, wrap: true, empty: true }
+  ]);
+  table('t_decisions', 'decisions', [
+    { f: 'n' }, { f: 'decision', left: true, wrap: true }, { f: 'raised_by', left: true },
+    { f: 'status', empty: true }, { f: 'owner', empty: true }, { f: 'due', empty: true }
+  ]);
+
+  // A chart is as tall as its box asks to be, so a page can stretch its charts to fill the window.
+  function chartH(el) {
+    var v = parseFloat(getComputedStyle(el).minHeight);
+    return v >= 190 ? Math.round(v) : 190;
+  }
+
+  function chart(name, id, label, build) {
+    dash.draw(name, function (el) {
+      var g = dash.data(id);
+      if (g.status === 'loading') return;
+      el.classList.remove('dash-skeleton');
+      if (g.status === 'error') { message(el, w("This chart couldn't load.", '차트를 불러오지 못했습니다.')); return; }
+      if (g.status !== 'ok') { message(el, '—'); return; }
+      var rows = rowsOf(g).map(function (r) { return Object.assign({}, r, { date: P(r.week_start) }); })
+        .filter(function (r) { return r.date; })
+        .sort(function (a, b) { return a.date - b.date; });
+      if (!rows.length) { message(el, w('No weeks to show yet.', '표시할 주차가 아직 없습니다.')); return; }
+      var W = Math.max(260, el.clientWidth || 600), H = chartH(el);
+      var m = { t: 22, r: 12, b: 26, l: 48 };
+      el.replaceChildren();
+      var svg = d3.select(el).append('svg').attr('role', 'img').attr('aria-label', label)
+        .attr('viewBox', '0 0 ' + W + ' ' + H).attr('height', H);
+      var tip = d3.select(el).append('div').attr('class', 'wr-tip').style('display', 'none');
+      var x = d3.scaleUtc()
+        .domain([rows[0].date, new Date(+rows[rows.length - 1].date + 7 * DAY)])
+        .range([m.l, W - m.r]);
+      var step = x(new Date(+rows[0].date + 7 * DAY)) - x(rows[0].date);
+      var bw = Math.max(2, step * 0.72);
+      var cx = function (d) { return x(d.date) + bw / 2; };
+      var every = Math.max(1, Math.ceil(52 / step));
+      svg.append('g').selectAll('text').data(rows.filter(function (d, i) { return (rows.length - 1 - i) % every === 0; })).join('text')
+        .attr('class', 'wr-tick').attr('text-anchor', 'middle').attr('x', cx).attr('y', H - 8)
+        .text(function (d) { return fTick(d.date); });
+      var c = { svg: svg, rows: rows, W: W, H: H, m: m, x: x, bw: bw, cx: cx, step: step };
+      c.yAxis = function (y, fmt, n) {
+        var ticks = y.ticks(n || 4);
+        var gy = svg.append('g');
+        gy.selectAll('line').data(ticks).join('line').attr('class', 'wr-grid')
+          .attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y);
+        gy.selectAll('text').data(ticks).join('text').attr('class', 'wr-tick').attr('text-anchor', 'end')
+          .attr('x', m.l - 6).attr('y', y).attr('dy', '0.32em').text(fmt);
+      };
+      c.base = function (y0) {
+        svg.append('line').attr('class', 'wr-axis').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y0).attr('y2', y0);
+      };
+      c.runs = function () {
+        var out = [];
+        rows.forEach(function (d, i) {
+          if (i && Math.round((d.date - rows[i - 1].date) / DAY) === 7) out[out.length - 1].push(d);
+          else out.push([d]);
+        });
+        return out;
+      };
+      c.hover = function (lines) {
+        svg.append('g').selectAll('rect').data(rows).join('rect').attr('class', 'wr-hit')
+          .attr('x', function (d) { return x(d.date) - (step - bw) / 2; }).attr('y', m.t)
+          .attr('width', step).attr('height', H - m.t - m.b)
+          .on('pointerenter pointermove', function (ev, d) {
+            var node = tip.node();
+            node.replaceChildren();
+            var h = document.createElement('div'); h.className = 'wr-tip-h'; h.textContent = d.week; node.append(h);
+            lines(d).forEach(function (t) { var r = document.createElement('div'); r.className = 'wr-tip-r'; r.textContent = t; node.append(r); });
+            tip.style('display', 'block');
+            var left = Math.max(0, Math.min(cx(d) + 10, el.clientWidth - node.offsetWidth - 4));
+            tip.style('left', left + 'px').style('top', m.t + 'px');
+          })
+          .on('pointerleave', function () { tip.style('display', 'none'); });
+      };
+      build(c);
+    });
+  }
+
+  chart('c_sales', 'weeks', 'Stacked bars of weekly Amazon and Shopify sales for each reported week', function (c) {
+    var y = d3.scaleLinear().domain([0, d3.max(c.rows, function (d) { return d.total; }) * 1.15]).nice().range([c.H - c.m.b, c.m.t]);
+    c.yAxis(y, function (v) { return '$' + d3.format('~s')(v).replace('k', 'K'); });
+    var g = c.svg.append('g');
+    g.selectAll('rect.a').data(c.rows).join('rect').attr('class', 'a')
+      .attr('x', function (d) { return c.x(d.date); }).attr('width', c.bw)
+      .attr('y', function (d) { return y(d.amazon); }).attr('height', function (d) { return y(0) - y(d.amazon); })
+      .style('fill', dash.colors[0]);
+    g.selectAll('rect.s').data(c.rows).join('rect').attr('class', 's')
+      .attr('x', function (d) { return c.x(d.date); }).attr('width', c.bw)
+      .attr('y', function (d) { return y(d.total); }).attr('height', function (d) { return y(d.amazon) - y(d.total); })
+      .style('fill', dash.colors[1]);
+    if (c.bw >= 38) {
+      g.selectAll('text').data(c.rows).join('text').attr('class', 'wr-val').attr('text-anchor', 'middle')
+        .attr('x', c.cx).attr('y', function (d) { return y(d.total) - 5; }).text(function (d) { return fK(d.total); });
+    }
+    c.base(y(0));
+    c.hover(function (d) { return [w('Total ', '합계 ') + f$(d.total), 'Amazon ' + f$(d.amazon), 'Shopify ' + f$(d.shopify)]; });
+  });
+
+  chart('c_roas', 'weeks', 'Line of Amazon PPC ROAS for each reported week, broken where a week has no report', function (c) {
+    var y = d3.scaleLinear().domain([0, d3.max(c.rows, function (d) { return d.roas; }) * 1.25]).nice().range([c.H - c.m.b, c.m.t]);
+    c.yAxis(y, d3.format('.1f'));
+    var line = d3.line().x(c.cx).y(function (d) { return y(d.roas); });
+    var g = c.svg.append('g');
+    g.selectAll('path').data(c.runs()).join('path').attr('d', line).style('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 2);
+    g.selectAll('circle').data(c.rows).join('circle').attr('cx', c.cx).attr('cy', function (d) { return y(d.roas); }).attr('r', 3.5).style('fill', dash.colors[0]);
+    if (c.step >= 38) {
+      g.selectAll('text').data(c.rows).join('text').attr('class', 'wr-val').attr('text-anchor', 'middle')
+        .attr('x', c.cx).attr('y', function (d) { return y(d.roas) - 9; }).text(function (d) { return fR(d.roas); });
+    }
+    c.base(y(0));
+    c.hover(function (d) { return ['ROAS ' + fR(d.roas)]; });
+  });
+
+  chart('c_subs', 'weeks', 'Bars of new Shopify subscriptions above the line and unsubscribes below it for each reported week', function (c) {
+    var up = d3.max(c.rows, function (d) { return d.new_subs; }) * 1.3;
+    var down = d3.max(c.rows, function (d) { return d.unsubs; }) * 1.3;
+    var y = d3.scaleLinear().domain([-down, up]).nice().range([c.H - c.m.b, c.m.t]);
+    c.yAxis(y, function (v) { return fN(Math.abs(v)); }, 5);
+    var g = c.svg.append('g');
+    g.selectAll('rect.n').data(c.rows).join('rect').attr('class', 'n')
+      .attr('x', function (d) { return c.x(d.date); }).attr('width', c.bw)
+      .attr('y', function (d) { return y(d.new_subs); }).attr('height', function (d) { return y(0) - y(d.new_subs); })
+      .style('fill', dash.colors[0]);
+    g.selectAll('rect.u').data(c.rows).join('rect').attr('class', 'u')
+      .attr('x', function (d) { return c.x(d.date); }).attr('width', c.bw)
+      .attr('y', y(0)).attr('height', function (d) { return y(-d.unsubs) - y(0); })
+      .style('fill', 'var(--cds-chart-muted)');
+    if (c.bw >= 22) {
+      g.selectAll('text.nv').data(c.rows).join('text').attr('class', 'wr-val nv').attr('text-anchor', 'middle')
+        .attr('x', c.cx).attr('y', function (d) { return y(d.new_subs) - 5; }).text(function (d) { return d.new_subs; });
+      g.selectAll('text.uv').data(c.rows).join('text').attr('class', 'wr-val uv').attr('text-anchor', 'middle')
+        .attr('x', c.cx).attr('y', function (d) { return y(-d.unsubs) + 13; }).text(function (d) { return d.unsubs; });
+    }
+    c.base(y(0));
+    c.hover(function (d) {
+      return [w('New ', '신규 ') + d.new_subs, w('Unsubscribed ', '해지 ') + d.unsubs, w('Net ', '순증 ') + (d.net_subs > 0 ? '+' : '') + d.net_subs, w('Active subscribers ', '활성 구독자 ') + fN(d.active_subs)];
+    });
+  });
+
+  chart('c_units', 'units_weekly', 'Bars of total units sold for each week with a figure', function (c) {
+    c.rows.forEach(function (d) { d.units = +d.units; });
+    var y = d3.scaleLinear().domain([0, d3.max(c.rows, function (d) { return d.units; }) * 1.15]).nice().range([c.H - c.m.b, c.m.t]);
+    c.yAxis(y, fN);
+    var g = c.svg.append('g');
+    g.selectAll('rect').data(c.rows).join('rect')
+      .attr('x', function (d) { return c.x(d.date); }).attr('width', c.bw)
+      .attr('y', function (d) { return y(d.units); }).attr('height', function (d) { return y(0) - y(d.units); })
+      .style('fill', dash.colors[0]);
+    if (c.bw >= 26) {
+      g.selectAll('text').data(c.rows).join('text').attr('class', 'wr-val').attr('text-anchor', 'middle')
+        .attr('x', c.cx).attr('y', function (d) { return y(d.units) - 5; }).text(function (d) { return fN(d.units); });
+    }
+    c.base(y(0));
+    c.hover(function (d) { return [fN(d.units) + w(' units', '개')]; });
+  });
+
+  chart('c_followers', 'social_weekly', 'Line of the follower total for each reported week', function (c) {
+    c.rows.forEach(function (d) { d.followers_total = +d.followers_total; d.follower_change = +d.follower_change; });
+    var ext = d3.extent(c.rows, function (d) { return d.followers_total; });
+    var pad = Math.max(50, (ext[1] - ext[0]) * 0.25);
+    var y = d3.scaleLinear().domain([ext[0] - pad, ext[1] + pad]).nice().range([c.H - c.m.b, c.m.t]);
+    c.yAxis(y, fN);
+    var line = d3.line().x(c.cx).y(function (d) { return y(d.followers_total); });
+    var g = c.svg.append('g');
+    g.selectAll('path').data(c.runs()).join('path').attr('d', line).style('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 2);
+    g.selectAll('circle').data(c.rows).join('circle').attr('cx', c.cx).attr('cy', function (d) { return y(d.followers_total); }).attr('r', 3.5).style('fill', dash.colors[0]);
+    if (c.step >= 46) {
+      g.selectAll('text').data(c.rows).join('text').attr('class', 'wr-val').attr('text-anchor', 'middle')
+        .attr('x', c.cx).attr('y', function (d) { return y(d.followers_total) - 9; }).text(function (d) { return fN(d.followers_total); });
+    }
+    c.hover(function (d) {
+      var out = [w('Followers ', '팔로워 ') + fN(d.followers_total), w('Change ', '증감 ') + (d.follower_change > 0 ? '+' : '') + fN(d.follower_change)];
+      if (!blank(d.engagement)) out.push(w('Engagement ', '참여도 ') + fN(+d.engagement));
+      return out;
+    });
+  });
+
+  dash.draw('c_sku', function (el) {
+    var g = dash.data('sku_wow');
+    if (g.status === 'loading') return;
+    el.classList.remove('dash-skeleton');
+    if (g.status === 'error') { message(el, w("This chart couldn't load.", '차트를 불러오지 못했습니다.')); return; }
+    var rows = rowsOf(g).map(function (r) { return { sku: String(r.sku), v: +r.wow_pct }; }).sort(function (a, b) { return b.v - a.v; });
+    if (!rows.length) { message(el, '—'); return; }
+    var W = Math.max(260, el.clientWidth || 600);
+    var rowH = Math.max(20, Math.floor((chartH(el) - 12) / rows.length)), m = { t: 6, r: 48, b: 6, l: Math.min(170, Math.round(W * 0.42)) };
+    var H = m.t + m.b + rows.length * rowH;
+    el.replaceChildren();
+    var svg = d3.select(el).append('svg').attr('role', 'img')
+      .attr('aria-label', 'Horizontal bars of week-over-week unit change for each product')
+      .attr('viewBox', '0 0 ' + W + ' ' + H).attr('height', H);
+    var lo = Math.min(0, d3.min(rows, function (d) { return d.v; }));
+    var hi = Math.max(0, d3.max(rows, function (d) { return d.v; }));
+    var x = d3.scaleLinear().domain([lo, hi]).range([m.l + 44, W - m.r]);
+    var gr = svg.append('g');
+    gr.selectAll('text.l').data(rows).join('text').attr('class', 'wr-tick l').attr('text-anchor', 'end')
+      .attr('x', m.l - 6).attr('y', function (d, i) { return m.t + i * rowH + rowH / 2; }).attr('dy', '0.32em')
+      .text(function (d) { return d.sku.length > 24 ? d.sku.slice(0, 23) + '…' : d.sku; });
+    gr.selectAll('rect').data(rows).join('rect')
+      .attr('x', function (d) { return Math.min(x(0), x(d.v)); }).attr('width', function (d) { return Math.abs(x(d.v) - x(0)); })
+      .attr('y', function (d, i) { return m.t + i * rowH + 5; }).attr('height', rowH - 10)
+      .style('fill', function (d) { return d.v >= 0 ? dash.colors[0] : 'var(--cds-chart-muted)'; });
+    gr.selectAll('text.v').data(rows).join('text').attr('class', 'wr-val v')
+      .attr('text-anchor', function (d) { return d.v >= 0 ? 'start' : 'end'; })
+      .attr('x', function (d) { return x(d.v) + (d.v >= 0 ? 5 : -5); })
+      .attr('y', function (d, i) { return m.t + i * rowH + rowH / 2; }).attr('dy', '0.32em')
+      .text(function (d) { return signed(d.v); });
+    svg.append('line').attr('class', 'wr-axis').attr('x1', x(0)).attr('x2', x(0)).attr('y1', m.t).attr('y2', H - m.b);
+  });
+
+  // Language: the words are in the page in both languages, and a class on the wrapper shows one of them.
+  var wraps = [].slice.call(root.querySelectorAll('.wr-wrap'));
+  var langBtns = [].slice.call(root.querySelectorAll('[data-set-lang]'));
+  function setLang(l, save) {
+    LANG = l === 'ko' ? 'ko' : 'en';
+    wraps.forEach(function (el) { el.classList.toggle('is-ko', LANG === 'ko'); });
+    langBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-set-lang') === LANG ? 'true' : 'false'); });
+    if (save) {
+      try { localStorage.setItem('wr-lang', LANG); } catch (e) { /* storage is optional */ }
+      LANG_DRAWS.forEach(function (n) { dash.draw(n); });
+    }
+  }
+  var startLang = 'en';
+  try { startLang = localStorage.getItem('wr-lang') || 'en'; } catch (e) { /* storage is optional */ }
+  setLang(startLang, false);
+  langBtns.forEach(function (b) { b.addEventListener('click', function () { setLang(b.getAttribute('data-set-lang'), true); }); });
+
+  // Tabs
+  var tabs = [].slice.call(root.querySelectorAll('.wr-tab'));
+  var pages = [].slice.call(root.querySelectorAll('.wr-page'));
+  function open(id, link) {
+    if (!pages.some(function (s) { return s.id === id; })) id = pages.length ? pages[0].id : null;
+    pages.forEach(function (s) { s.hidden = s.id !== id; });
+    wraps.forEach(function (el) { el.classList.toggle('is-sub', id !== 'summary'); });
+    tabs.forEach(function (t) {
+      var on = t.getAttribute('data-tab') === id;
+      t.classList.toggle('is-on', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    if (link && id) dash.setLink(id);
+  }
+  function current() {
+    var on = tabs.filter(function (t) { return t.classList.contains('is-on'); })[0];
+    return on ? on.getAttribute('data-tab') : 'summary';
+  }
+  tabs.forEach(function (t) { t.addEventListener('click', function () { open(t.getAttribute('data-tab'), true); }); });
+  open((location.hash || '').replace('#', '') || 'summary', false);
+
+  // One screen per page: shrink the open page a little when it is taller than the window.
+  var printing = false, fitTimer = null;
+  function fit() {
+    if (printing) return;
+    var page = pages.filter(function (s) { return !s.hidden; })[0];
+    if (!page) return;
+    page.style.zoom = '';
+    var sc = scroller();
+    var limit = (sc ? sc.getBoundingClientRect().bottom : window.innerHeight) - 32;
+    var top = page.getBoundingClientRect().top + (sc ? sc.scrollTop : (window.scrollY || 0));
+    var about = root.querySelector('#about');
+    var avail = limit - top - (about ? about.offsetHeight + 16 : 0);
+    if (avail < 320) return;
+    var charts = [].slice.call(page.querySelectorAll('.wr-chart[data-draw]'));
+    var cur = parseFloat(page.style.getPropertyValue('--wr-chart-h')) || 190;
+    var base = page.offsetHeight - (charts.length ? cur - 190 : 0);
+    var want = 190;
+    if (base > avail) page.style.zoom = String(Math.max(0.6, Math.floor((avail / base) * 100) / 100));
+    else if (charts.length) want = Math.min(280, 190 + Math.floor(avail - base));
+    setChartH(page, charts, cur, want);
+    clearTimeout(settleTimer);
+    settleTimer = setTimeout(function () { settle(3); }, 250);
+  }
+  var settleTimer = null;
+  function setChartH(page, charts, cur, want) {
+    if (want === cur) return;
+    if (want === 190) page.style.removeProperty('--wr-chart-h'); else page.style.setProperty('--wr-chart-h', want + 'px');
+    charts.forEach(function (c) { dash.draw(c.getAttribute('data-draw')); });
+  }
+  // The box that scrolls the page: an ancestor that scrolls, or else the window.
+  function scroller() {
+    var el = wraps[0];
+    while (el && el.parentElement) {
+      el = el.parentElement;
+      if (el === document.body || el === document.documentElement) break;
+      var oy = getComputedStyle(el).overflowY;
+      if (oy === 'auto' || oy === 'scroll') return el;
+    }
+    return null;
+  }
+  // After the page has settled, take back whatever still scrolls: first from the charts, then by shrinking.
+  function settle(left) {
+    if (printing) return;
+    var page = pages.filter(function (s) { return !s.hidden; })[0];
+    if (!page) return;
+    var sc = scroller();
+    var over = sc ? sc.scrollHeight - sc.clientHeight : document.documentElement.scrollHeight - window.innerHeight;
+    if (over <= 2) {
+      // Room to spare after shrinking: grow back toward full size, never on the last pass.
+      var z0 = parseFloat(page.style.zoom) || 1;
+      var lim = (sc ? sc.getBoundingClientRect().bottom : window.innerHeight) - 32;
+      var r = page.getBoundingClientRect();
+      var ab = root.querySelector('#about');
+      var spare = lim - r.bottom - (ab ? ab.offsetHeight + 16 : 0);
+      if (left > 0 && z0 < 1 && spare > 24 && r.height > 0) {
+        page.style.zoom = String(Math.min(1, Math.floor(z0 * ((r.height + spare - 8) / r.height) * 100) / 100));
+        settleTimer = setTimeout(function () { settle(left - 1); }, 250);
+      }
+      return;
+    }
+    var charts = [].slice.call(page.querySelectorAll('.wr-chart[data-draw]'));
+    var cur = parseFloat(page.style.getPropertyValue('--wr-chart-h')) || 190;
+    if (charts.length && cur > 190) setChartH(page, charts, cur, Math.max(190, Math.floor(cur - over - 8)));
+    else {
+      var z = parseFloat(page.style.zoom) || 1;
+      var h = page.getBoundingClientRect().height;
+      if (h > 0) page.style.zoom = String(Math.max(0.6, Math.floor(z * ((h - over - 8) / h) * 100) / 100));
+    }
+    if (left > 0) settleTimer = setTimeout(function () { settle(left - 1); }, 250);
+  }
+  function refit() { clearTimeout(fitTimer); fitTimer = setTimeout(fit, 80); }
+  tabs.forEach(function (t) { t.addEventListener('click', refit); });
+  langBtns.forEach(function (b) { b.addEventListener('click', refit); });
+  window.addEventListener('resize', refit);
+  setTimeout(fit, 150);
+  setTimeout(fit, 600);
+  setTimeout(fit, 2000);
+
+  // Previous and next page, by the arrow buttons or the arrow keys.
+  function step(d) {
+    var ids = tabs.map(function (t) { return t.getAttribute('data-tab'); });
+    var i = ids.indexOf(current()) + d;
+    if (i >= 0 && i < ids.length) { open(ids[i], true); refit(); }
+  }
+  [].slice.call(root.querySelectorAll('[data-step]')).forEach(function (b) {
+    b.addEventListener('click', function () { step(+b.getAttribute('data-step')); });
+  });
+  document.addEventListener('keydown', function (e) {
+    var t = e.target, tag = t && t.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.key === 'ArrowRight') step(1); else if (e.key === 'ArrowLeft') step(-1);
+  });
+
+  // Parts that are folded away until asked for.
+  var mores = [].slice.call(root.querySelectorAll('[data-more]'));
+  function moreTarget(b) { return root.querySelector('#' + b.getAttribute('data-more')); }
+  mores.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var el = moreTarget(b);
+      if (!el) return;
+      el.hidden = !el.hidden;
+      b.setAttribute('aria-expanded', el.hidden ? 'false' : 'true');
+      refit();
+    });
+  });
+
+  window.addEventListener('beforeprint', function () {
+    printing = true;
+    pages.forEach(function (s) { s.hidden = false; s.style.zoom = ''; s.style.removeProperty('--wr-chart-h'); });
+    wraps.forEach(function (el) { el.classList.remove('is-sub'); });
+    mores.forEach(function (b) { var el = moreTarget(b); if (el) el.hidden = false; });
+  });
+  window.addEventListener('afterprint', function () {
+    printing = false;
+    mores.forEach(function (b) { var el = moreTarget(b); if (el) el.hidden = b.getAttribute('aria-expanded') !== 'true'; });
+    open(current(), false);
+    refit();
+  });
+})();
+</script>
+<script>window.__runAll();document.addEventListener('click',function(){setTimeout(window.__runAll,0);});document.addEventListener('keydown',function(){setTimeout(window.__runAll,0);});window.addEventListener('resize',function(){setTimeout(window.__runAll,0);});new ResizeObserver(function(){window.__runAll();}).observe(document.querySelector('.wr-wrap'));</script>
+</body>
+</html>
